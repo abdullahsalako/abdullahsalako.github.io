@@ -391,3 +391,12 @@ footer.site{border-top:1px solid var(--line);padding:32px 0}
   header.site,.lightbox,.hero-teasers{display:none}
   body{background:#fff;color:#000}
 }
+.contact-email-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:8px}
+.contact-email-actions .contact-email-cta{margin-top:0}
+.contact-copy-btn{font:500 13px/1 var(--body);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:border-color .2s,color .2s}
+.contact-copy-btn:hover,.contact-copy-btn:focus-visible{border-color:var(--ink)}
+.form-optional{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.form-optional summary{font:500 13px/1.4 var(--body);color:var(--muted);cursor:pointer;user-select:none}
+.form-optional[open] summary{margin-bottom:14px;color:var(--ink)}
+.blog-ad-slot{margin:40px 0 12px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-height:120px;text-align:center}
+.blog-ad-label{font:500 10px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}

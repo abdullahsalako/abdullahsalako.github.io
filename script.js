@@ -423,6 +423,23 @@ document.addEventListener('click', function (e) {
 });
 
 /* ---------- project enquiries ---------- */
+var copyEmailBtn = document.querySelector('[data-copy-email]');
+if (copyEmailBtn) copyEmailBtn.addEventListener('click', function () {
+  var addr = copyEmailBtn.getAttribute('data-copy-email');
+  if (!addr) return;
+  var prev = copyEmailBtn.textContent;
+  var done = function () {
+    copyEmailBtn.textContent = 'Email copied';
+    setTimeout(function () { copyEmailBtn.textContent = prev; }, 2200);
+    if (typeof gtag === 'function') {
+      gtag('event', 'email_click', { email_type: 'copy', page_path: location.pathname });
+    }
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(addr).then(done).catch(function () {});
+  }
+});
+
 var enquiryForm = document.querySelector('form.contact-form');
 if (enquiryForm) enquiryForm.addEventListener('submit', async function (event) {
   event.preventDefault();
@@ -432,9 +449,15 @@ if (enquiryForm) enquiryForm.addEventListener('submit', async function (event) {
   button.disabled = true;
   status.textContent = 'Sending your enquiry…';
   try {
-    var response = await fetch(enquiryForm.dataset.endpoint, {method:'POST', body: new URLSearchParams(new FormData(enquiryForm))});
+    var formData = new FormData(enquiryForm);
+    var selectedService = String(formData.get('service') || 'unspecified');
+    var response = await fetch(enquiryForm.dataset.endpoint, {method:'POST', body: new URLSearchParams(formData)});
     var result = await response.json();
     if (!response.ok || !result.ok) throw new Error('Submission failed');
+    if (typeof gtag === 'function') {
+      gtag('event', 'generate_lead', { form_name: 'project_enquiry', service: selectedService, page_path: location.pathname });
+      gtag('event', 'enquiry_submit', { service: selectedService, page_path: location.pathname });
+    }
     enquiryForm.reset();
     status.textContent = 'Thank you. Your enquiry has been sent.';
   } catch (error) {
