@@ -133,9 +133,10 @@ async function main() {
 
     const date = new Date(item.pubDate);
     const cover = await localise(item.enclosure?.['@_url'], base, 'cover');
-    const subtitle = String(item.description || '').trim();
+    const decodeEntities = (s) => domino.createDocument(`<body>${String(s || '')}</body>`).body.textContent.trim();
+    const subtitle = decodeEntities(item.description);
     const front = {
-      title: String(item.title).trim(),
+      title: decodeEntities(item.title),
       slug: base,
       status: STATUS,
       date: date.toISOString().slice(0, 10),

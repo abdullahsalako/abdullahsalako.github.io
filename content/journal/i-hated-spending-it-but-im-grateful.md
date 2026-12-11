@@ -4,8 +4,8 @@ slug: i-hated-spending-it-but-im-grateful
 status: published
 date: '2026-11-25'
 tag: Essay
-dek: I&#8217;m learning how to be more antifragile
-description: I&#8217;m learning how to be more antifragile
+dek: I’m learning how to be more antifragile
+description: I’m learning how to be more antifragile
 cover: /assets/journal/i-hated-spending-it-but-im-grateful/cover.jpg
 sourceUrl: 'https://salakoaderemi.substack.com/p/i-hated-spending-it-but-im-grateful'
 ---
