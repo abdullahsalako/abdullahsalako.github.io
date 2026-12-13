@@ -676,7 +676,9 @@ blockquote,
 
 /* CTA Band */
 .home-cta {
-  background: transparent;
+  position: relative;
+  z-index: 2;
+  background: var(--paper);
   padding-block: clamp(48px, 6vw, 80px);
 }
 
@@ -685,6 +687,11 @@ blockquote,
   color: var(--paper);
   border-radius: 24px;
   padding: clamp(32px, 5vw, 60px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px 40px;
 }
 
 .home-cta h2 {
