@@ -465,19 +465,47 @@ if (enquiryForm) enquiryForm.addEventListener('submit', async function (event) {
   } finally { button.disabled = false; }
 });
 
-/* ---------- intro preloader (Caveat handwritten reveal) ---------- */
+/* ---------- intro preloader (index.html) ---------- */
 (function () {
   var root = document.documentElement;
   var intro = document.getElementById('intro');
   if (!intro || !root.classList.contains('intro-on')) return;
 
-  var hand = document.getElementById('intro-hand');
-  var WRITE = 1650, HOLD = 520, FADE = 420, HERO_WAIT = 200;
-  var dismissed = false, started = false;
+  // 2200 + 520 + 420 = 3.1s, or 3.3s if the hero image still needs a moment
+  var WRITE = 2200, HOLD = 520, FADE = 420, HERO_WAIT = 200;
+  var strokes = [].slice.call(intro.querySelectorAll('.intro-stroke'));
+  var fills = [].slice.call(intro.querySelectorAll('.intro-fill'));
+  var pen = document.getElementById('intro-pen');
+  // each letter is traced as one or more outlines, then inked in once its last outline is done
+  var glyphOf = strokes.map(function (path) { return +path.getAttribute('data-g'); });
+  var lastStroke = {};
+  glyphOf.forEach(function (g, i) { lastStroke[g] = i; });
+  var lengths = strokes.map(function (path) {
+    var len = path.getTotalLength();
+    path.style.strokeDasharray = len;
+    path.style.strokeDashoffset = len;
+    return len;
+  });
+  var total = lengths.reduce(function (a, b) { return a + b; }, 0);
+  var raf = null, dismissed = false;
+
+  function draw(distance) {
+    var walked = 0, active = 0, at = 0;
+    for (var i = 0; i < strokes.length; i++) {
+      var drawn = Math.max(0, Math.min(lengths[i], distance - walked));
+      strokes[i].style.strokeDashoffset = lengths[i] - drawn;
+      if (drawn > 0) { active = i; at = drawn; }
+      if (lastStroke[glyphOf[i]] === i && fills[glyphOf[i]]) fills[glyphOf[i]].classList.toggle('is-on', drawn >= lengths[i] - 0.5);
+      walked += lengths[i];
+    }
+    var point = strokes[active].getPointAtLength(at);
+    pen.setAttribute('transform', 'translate(' + point.x + ',' + point.y + ') rotate(34)');
+  }
 
   function dismiss(fade) {
     if (dismissed) return;
     dismissed = true;
+    if (raf) cancelAnimationFrame(raf);
     try { sessionStorage.setItem('rv-intro', '1'); } catch (e) {}
     intro.style.transitionDuration = fade + 'ms';
     intro.classList.add('is-out');
@@ -487,6 +515,7 @@ if (enquiryForm) enquiryForm.addEventListener('submit', async function (event) {
     }, fade);
   }
 
+  // hold the curtain until the hero image is ready, but never for long
   function whenHeroReady(next) {
     var hero = document.querySelector('.hero-figure img');
     if (!hero || hero.complete) return next();
@@ -498,35 +527,27 @@ if (enquiryForm) enquiryForm.addEventListener('submit', async function (event) {
   }
 
   function skip() {
-    if (hand) hand.classList.add('is-writing');
+    draw(total);
+    pen.classList.remove('is-writing');
     dismiss(250);
   }
 
-  var skipBtn = document.getElementById('intro-skip');
-  if (skipBtn) skipBtn.addEventListener('click', skip);
+  document.getElementById('intro-skip').addEventListener('click', skip);
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !dismissed) skip();
   });
 
-  function startWriting() {
-    if (started || dismissed) return;
-    started = true;
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        if (hand) hand.classList.add('is-writing');
-        setTimeout(function () {
-          whenHeroReady(function () { dismiss(FADE); });
-        }, WRITE + HOLD);
-      });
-    });
-  }
-
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(startWriting);
-    setTimeout(startWriting, 350);
-  } else {
-    startWriting();
-  }
+  draw(0);
+  pen.classList.add('is-writing');
+  var start = null;
+  raf = requestAnimationFrame(function step(now) {
+    if (start === null) start = now;
+    var t = Math.min(1, (now - start) / WRITE);
+    draw(t * t * (3 - 2 * t) * total);          // smoothstep, so it starts and settles gently
+    if (t < 1) { raf = requestAnimationFrame(step); return; }
+    pen.classList.remove('is-writing');          // lift the pen off the finished name
+    setTimeout(function () { whenHeroReady(function () { dismiss(FADE); }); }, HOLD);
+  });
 })();
 
 /* ---------- scroll reveal (runs last so dynamically-inserted .reveal elements, e.g. the work index rows, are included) ---------- */
