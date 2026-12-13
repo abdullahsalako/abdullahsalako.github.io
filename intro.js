@@ -1,9 +1,9 @@
 /* Name-writing intro: plays on the first page of every new browser session, whichever page the visit starts on.
    Loaded as a blocking script right after <body> opens. The animation itself lives in script.js. */
 (function () {
-  var d = document.documentElement, seen = false;
-  try { seen = sessionStorage.getItem('rv-intro') === '1'; } catch (e) {}
-  if (seen || window.matchMedia('(prefers-reduced-motion: reduce)').matches || (location.pathname === '/' && window.matchMedia('(max-width: 760px)').matches) || !document.body) return;
+  var d = document.documentElement, seen = false, force = /[?&]intro=1(?:&|$)/.test(location.search);
+  try { seen = !force && sessionStorage.getItem('rv-intro') === '1'; } catch (e) {}
+  if (seen || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !document.body) return;
   try { sessionStorage.setItem('rv-intro', '1'); } catch (e) {}
   d.classList.add('intro-on');
   // failsafe: never leave the page covered if script.js never runs
