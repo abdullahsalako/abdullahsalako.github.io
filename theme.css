@@ -424,8 +424,13 @@ blockquote,
    Homepage Editorial Hero & Sections
    ========================================================================== */
 .hero {
-  position: relative;
+  position: relative !important;
+  top: auto !important;
+  transform: none !important;
+  opacity: 1 !important;
   background: transparent;
+  padding-top: clamp(44px, 6vw, 80px);
+  padding-bottom: clamp(48px, 6vw, 84px);
 }
 
 .hero-editorial {
@@ -498,6 +503,8 @@ blockquote,
 }
 
 .hero-film-wide {
+  max-width: none !important;
+  width: 100%;
   margin: 0 0 clamp(36px, 5vw, 56px);
 }
 
@@ -622,9 +629,12 @@ blockquote,
 
 /* Services */
 .home-services {
+  position: relative;
+  z-index: 2;
   background: var(--paper-elevated);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
+  padding-block: clamp(64px, 8vw, 108px);
 }
 
 .service-grid {
@@ -695,6 +705,15 @@ blockquote,
   align-items: center;
   justify-content: space-between;
   gap: 28px 40px;
+}
+
+.home-cta .cta-row > div {
+  flex: 1 1 420px;
+  max-width: 640px;
+}
+
+.home-cta .about-cv {
+  flex: none;
 }
 
 .home-cta h2 {
