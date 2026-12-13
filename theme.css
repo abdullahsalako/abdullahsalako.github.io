@@ -764,6 +764,31 @@ footer.site {
   border-top: 1px solid var(--line);
 }
 
+/* Caveat Handwritten Name-Writing Intro */
+.intro-hand-wrap {
+  padding: 0 24px;
+  text-align: center;
+}
+
+.intro-hand {
+  display: inline-block;
+  font-family: var(--hand);
+  font-weight: 600;
+  font-size: clamp(2.8rem, 9.5vw, 6.4rem);
+  line-height: 1.15;
+  color: var(--accent);
+  white-space: nowrap;
+  transform: rotate(-2deg);
+  clip-path: inset(-10% 100% -10% -4%);
+  -webkit-clip-path: inset(-10% 100% -10% -4%);
+  transition: clip-path 1.65s cubic-bezier(0.37, 0, 0.25, 1), -webkit-clip-path 1.65s cubic-bezier(0.37, 0, 0.25, 1);
+}
+
+.intro-hand.is-writing {
+  clip-path: inset(-10% -4% -10% -4%);
+  -webkit-clip-path: inset(-10% -4% -10% -4%);
+}
+
 .foot-row a:hover {
   color: var(--accent);
 }
