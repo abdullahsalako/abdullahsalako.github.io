@@ -531,6 +531,24 @@ blockquote,
   color: var(--ink);
 }
 
+/* Manifesto Band (full-bleed vermilion red statement) */
+.manifesto-band {
+  background: #d90a14;
+  color: #faf8f3;
+  padding-block: clamp(44px, 6.5vw, 84px);
+}
+
+.manifesto-band p {
+  margin: 0;
+  font-family: var(--body);
+  font-weight: 400;
+  font-size: clamp(1.8rem, 3.8vw, 3.15rem);
+  line-height: 1.24;
+  letter-spacing: -0.015em;
+  color: #faf8f3;
+  max-width: 28ch;
+}
+
 /* Services */
 .home-services {
   background: var(--paper-elevated);
