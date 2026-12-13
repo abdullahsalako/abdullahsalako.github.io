@@ -50,7 +50,7 @@ for (const f of pages) {
   if (!stub) {
     if (!/addons\/addons\.css/.test(h) || !/addons\/addons\.js/.test(h)) problems.push('missing addons css/js');
     if (!/script\.js\?v=\d+/.test(h)) problems.push('missing versioned script.js');
-    if (!/family=Jost/.test(h) || !/family=Inter/.test(h)) problems.push('fonts link is not Inter + Jost');
+    if (!/family=Bagel\+Fat\+One/.test(h) || !/family=Newsreader/.test(h)) problems.push('fonts link is not Bagel Fat One + Newsreader');
   }
   if (/Fraunces/.test(h)) problems.push('still loads Fraunces');
   if (/data-ao="[^"]*curtain/.test(h) || /curtain:\s*true/.test(h)) problems.push('page-transition curtain switched on');
