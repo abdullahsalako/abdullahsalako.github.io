@@ -441,6 +441,34 @@ if (copyEmailBtn) copyEmailBtn.addEventListener('click', function () {
 });
 
 var enquiryForm = document.querySelector('form.contact-form');
+if (enquiryForm) {
+  (function prefillPackage() {
+    var params = new URLSearchParams(location.search);
+    var pkg = params.get('package');
+    if (!pkg) return;
+    var map = {
+      'sample-edit': { service: 'Not sure yet', note: 'Interested in: Paid sample edit ($20, credited to first package).\n\n' },
+      'short-form': { service: 'Short-form & social content', note: 'Interested in: Reel / Short / TikTok ($30).\n\n' },
+      'colour-grading': { service: 'Colour grading', note: 'Interested in: Colour grading only ($60).\n\n' },
+      'youtube': { service: 'YouTube video editing', note: 'Interested in: Long form YouTube ($150, up to 15 minutes).\n\n' },
+      'ai-video': { service: 'AI video pipeline & generation', note: 'Interested in: AI video pipeline & generation (from $120/min).\n\n' },
+      'retainer': { service: 'Not sure yet', note: 'Interested in: Monthly retainer (from $400).\n\n' }
+    };
+    var cfg = map[pkg];
+    if (!cfg) return;
+    var serviceEl = enquiryForm.querySelector('select[name="service"]');
+    if (serviceEl) {
+      for (var i = 0; i < serviceEl.options.length; i++) {
+        if (serviceEl.options[i].textContent.trim() === cfg.service) {
+          serviceEl.selectedIndex = i;
+          break;
+        }
+      }
+    }
+    var briefEl = enquiryForm.querySelector('textarea[name="brief"]');
+    if (briefEl && !briefEl.value) briefEl.value = cfg.note;
+  })();
+}
 if (enquiryForm) enquiryForm.addEventListener('submit', async function (event) {
   event.preventDefault();
   var status = enquiryForm.querySelector('.form-status');
