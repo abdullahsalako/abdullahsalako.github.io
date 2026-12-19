@@ -126,6 +126,7 @@ function writePost(post, tpl) {
     description: esc(post.description),
     url: post.url,
     image: esc(post.image),
+    imageAlt: esc(post.coverAlt || `Cover image for ${post.title}`),
     isoDate: post.isoDate,
     displayDate: post.displayDate,
     readTime: esc(post.readTime),
@@ -236,16 +237,30 @@ function writeLlms(published) {
   const posts = published.map((p) => `- [${p.title}](${p.url}): ${p.description}`).join('\n');
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# ${AUTHOR} — Remi Visuals
 
-> Official portfolio and blog of ${AUTHOR} (Remi Visuals), a video editor and colourist based in Nigeria, working remotely with clients worldwide. Cinematic video editing, DaVinci Resolve colour grading, motion design, creative direction and social content.
+> Official portfolio and blog of ${AUTHOR} (Remi Visuals), a video editor and DaVinci Resolve colourist based in Nigeria, working remotely with clients worldwide. Cinematic video editing, DaVinci Resolve colour grading, AI video pipeline finishing, motion design, creative direction and social content.
 
 ## Pages
 
 - [Home](${SITE}/): Who I am, selected work and how to hire me
-- [Portfolio](${SITE}/portfolio): Selected video editing and colour work
+- [Portfolio](${SITE}/portfolio): Selected video editing, colour grading and photography work
+- [All Films](${SITE}/films): Full video portfolio gallery
+- [All Photography](${SITE}/photography): Full photography gallery
 - [Red Eye Effect](${SITE}/work/red-eye-effect/): Case study — a cinematic colour study graded in DaVinci Resolve
-- [Services](${SITE}/services): YouTube editing, short-form video, DaVinci Resolve colour grading and content strategy
-- [About](${SITE}/about): Background and approach
-- [Contact](${SITE}/contact): Hire me for editing or colour work — hello@aderemisalako.me
+- [Real Estate Property Tour](${SITE}/work/real-estate-property-tour/): Case study — vertical short-form architectural video edit
+- [Services & Pricing](${SITE}/services): YouTube editing, short-form video, DaVinci Resolve colour grading, AI video pipeline and content strategy
+- [YouTube Video Editing](${SITE}/services/youtube-video-editing/): Dedicated service page for long-form YouTube creators and brands
+- [Creator Toolkit](${SITE}/toolkit): Free video editing checklists, content planning templates and colour grading starter guides
+- [About](${SITE}/about): Background, approach, tools and downloadable CV
+- [Contact](${SITE}/contact): Hire me or request a sample edit — hello@aderemisalako.me
+
+## Pricing & Packages (USD)
+
+- [Paid sample edit](${SITE}/contact?package=sample-edit): $20 (up to 60s test cut, delivered in 24–48h, credited toward first package)
+- [Reel / Short / TikTok](${SITE}/contact?package=short-form): $30 per vertical video
+- [Colour grading only](${SITE}/contact?package=colour-grading): $60 per video in DaVinci Resolve
+- [Long-form YouTube](${SITE}/contact?package=youtube): $150 (up to 15 minutes, 2 revision rounds)
+- [AI video pipeline & generation](${SITE}/contact?package=ai-video): from $120/min (scene/character continuity, Fusion compositing & Resolve grade)
+- [Monthly retainer](${SITE}/contact?package=retainer): from $400/month (dedicated weekly editing & grading capacity)
 
 ## Blog
 

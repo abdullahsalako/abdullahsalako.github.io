@@ -40,8 +40,8 @@ if (navToggle && navPanel) {
   var page = norm(location.pathname.split('/').filter(Boolean)[0] || '');
   if (page === 'work' || page === 'project' || page === 'films' || page === 'photography') page = 'portfolio';  // case studies and the all-films / all-photography galleries live under the portfolio
   document.querySelectorAll('.site-nav a').forEach(function (link) {
-    var href = norm(link.getAttribute('href').split('#')[0].split('?')[0]);
-    var active = href === page;
+    var raw = link.getAttribute('href') || '';
+    var active = raw.indexOf('#') === -1 && norm(raw.split('?')[0]) === page;
     link.classList.toggle('on', active);
     if (active) link.setAttribute('aria-current', 'page');
   });

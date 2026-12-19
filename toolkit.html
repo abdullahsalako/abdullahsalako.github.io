@@ -1,47 +1,159 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Free creator resources from Remi Visuals: editing checklists, templates, workflows and practical tools for making better videos." />
-  <title>Creator Toolkit | Remi Visuals</title>
-  <link rel="canonical" href="https://aderemisalako.me/toolkit" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Caveat:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="/theme.css?v=12" />
-  <link rel="stylesheet" href="/addons/addons.css?v=2" />
-  <script>window.AO = { reveal: false };</script>
-  <script src="/addons/addons.js?v=2" defer></script>
-  <script src="script.js?v=6" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site">
-    <div class="head-row">
-      <a class="brand" href="/" aria-label="Aderemi Salako — home"><span class="brand-name">Aderemi A. Salako</span><span class="brand-mark">Remi Visuals</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">Menu <span aria-hidden="true">☰</span></button>
-      <div class="nav-panel" id="primary-menu"><nav class="site-nav" aria-label="Primary">
-        <a href="/services">Services</a>
-        <a href="/services#pricing">Pricing</a><a href="/toolkit">Creator Toolkit</a>
-        <details class="nav-dropdown"><summary>About <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="/about">About Me</a><a href="/blog/">Blog</a></div></details>
-        <a href="/portfolio">Portfolio</a>
-      </nav><div class="nav-actions"><a class="nav-cta" href="/contact">Let's Begin</a></div></div>
-    </div>
-  </header>
-  <main id="main-content">
-    <section class="interior-hero"><div class="wrap"><div class="section-head"><div><p class="kicker">Free resources for better work</p><h1>Creator Toolkit</h1></div><p class="note">Practical templates, checklists and workflows for creators who want to make better videos with less friction.</p></div></div></section>
-    <section class="interior-layer ao-curve"><div class="wrap">
-      <div class="section-head"><h2>Start here</h2><p class="note">A small library of useful things I use in my own creative workflow.</p></div>
-      <div class="service-grid toolkit-grid">
-        <article class="service toolkit-card"><p class="kicker">01 · Workflow</p><h3>Video editing checklist</h3><p>A simple pass-by-pass checklist for moving from rough cut to a clean, finished export.</p><a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Video%20Editing%20Checklist">Get the checklist &rarr;</a></article>
-        <article class="service toolkit-card"><p class="kicker">02 · Planning</p><h3>Content planning template</h3><p>Turn loose ideas into a repeatable rhythm of hooks, formats and publish-ready videos.</p><a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Content%20Planning%20Template">Get the template &rarr;</a></article>
-        <article class="service toolkit-card"><p class="kicker">03 · Colour</p><h3>Colour grading starter guide</h3><p>A practical order of operations for getting from a flat image to a confident, consistent look in DaVinci Resolve.</p><a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Colour%20Grading%20Guide">Get the guide &rarr;</a></article>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f0e8" />
+    <script src="/analytics.js" defer></script>
+    <meta name="description" content="Free creator resources from Aderemi Salako (Remi Visuals): video editing checklists, content planning templates and DaVinci Resolve colour grading workflows." />
+    <title>Creator Toolkit | Free Editing &amp; Colour Resources | Remi Visuals</title>
+    <link rel="canonical" href="https://aderemisalako.me/toolkit" />
+    <meta property="og:title" content="Creator Toolkit — Free Video Editing &amp; Colour Resources" />
+    <meta property="og:description" content="Practical templates, editing checklists and DaVinci Resolve colour grading workflows from Aderemi Salako." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aderemisalako.me/toolkit" />
+    <meta property="og:site_name" content="Remi Visuals" />
+    <meta property="og:locale" content="en_NG" />
+    <meta property="og:image" content="https://aderemisalako.me/assets/og-share-v6.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@remmivisuals" />
+    <meta name="twitter:title" content="Creator Toolkit — Remi Visuals" />
+    <meta name="twitter:description" content="Practical templates, editing checklists and DaVinci Resolve colour workflows for creators." />
+    <meta name="twitter:image" content="https://aderemisalako.me/assets/og-share-v6.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Caveat:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/theme.css?v=13" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["WebPage", "CollectionPage"],
+            "@id": "https://aderemisalako.me/toolkit",
+            "url": "https://aderemisalako.me/toolkit",
+            "name": "Creator Toolkit — Free Editing and Colour Resources",
+            "description": "Free creator resources from Remi Visuals: editing checklists, content planning templates and DaVinci Resolve colour grading workflows.",
+            "isPartOf": { "@id": "https://aderemisalako.me/#website" },
+            "author": { "@id": "https://aderemisalako.me/#person" },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aderemisalako.me/" },
+                { "@type": "ListItem", "position": 2, "name": "Creator Toolkit", "item": "https://aderemisalako.me/toolkit" }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="/addons/addons.css?v=2" />
+    <script src="/addons/addons.js?v=2" data-ao="cursor,progress,recede" defer></script>
+    <script src="/script.js?v=8" defer></script>
+    <link rel="icon" type="image/png" href="/portrait-favicon.png" />
+    <link rel="apple-touch-icon" href="/portrait-favicon.png" />
+  </head>
+  <body>
+    <script src="/intro.js"></script>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site">
+      <div class="head-row">
+        <a class="brand" href="/" aria-label="Aderemi Salako — home"><span class="brand-name">Aderemi A. Salako</span><span class="brand-mark">Remi Visuals</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">Menu <span aria-hidden="true">☰</span></button>
+        <div class="nav-panel" id="primary-menu">
+          <nav class="site-nav" aria-label="Primary">
+            <a href="/services">Services</a>
+            <a href="/services#pricing">Pricing</a>
+            <a href="/toolkit">Creator Toolkit</a>
+            <details class="nav-dropdown">
+              <summary>About <span aria-hidden="true">⌄</span></summary>
+              <div class="nav-dropdown-menu">
+                <a href="/about">About Me</a>
+                <a href="/blog/">Blog</a>
+              </div>
+            </details>
+            <a href="/portfolio">Portfolio</a>
+          </nav>
+          <div class="nav-actions">
+            <div class="nav-social" aria-label="Social media">
+              <a href="https://www.instagram.com/aderemi.salako/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a>
+              <a href="https://www.linkedin.com/in/abdullah-salako-aderemi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.4 8.7h3.7V21H3.4zM9.3 8.7h3.5v1.7h.1c.5-1 1.7-2 3.5-2 3.8 0 4.5 2.5 4.5 5.7V21h-3.7v-6.1c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9.3z"/></svg></a>
+              <a href="https://www.youtube.com/@aderemi.salako" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.1a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.4a2.7 2.7 0 0 0-1.9 1.9A28 28 0 0 0 2 12a28 28 0 0 0 .4 4.9 2.7 2.7 0 0 0 1.9 1.9c1.7.4 7.7.4 7.7.4s6 0 7.7-.4a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.9ZM10 15.2V8.8l5.5 3.2z"/></svg></a>
+            </div>
+            <a class="nav-cta" href="/contact">Let's Begin</a>
+          </div>
+        </div>
       </div>
-      <div class="toolkit-note"><p class="kicker">More resources are coming</p><p>I’m building this library around the tools, decisions and lessons that make the biggest difference in a real editing workflow.</p><a class="link-cta" href="/contact">Suggest a resource &rarr;</a></div>
-    </div></section>
-  </main>
-  <footer class="site-footer"><div class="wrap"><p>© <span id="year"></span> Aderemi Salako · Remi Visuals</p><a href="/contact">Let’s work together →</a></div></footer>
-</body>
+    </header>
+
+    <main id="main-content">
+      <section class="interior-hero" data-recede>
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Free resources for better work</p>
+              <h1>Creator Toolkit</h1>
+            </div>
+            <p class="note">Practical templates, checklists and workflows for creators who want to make better videos with less friction.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="interior-layer ao-curve">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Start here</h2>
+            <p class="note">A small library of useful things I use in my own creative workflow.</p>
+          </div>
+          <div class="service-grid toolkit-grid">
+            <article class="service toolkit-card">
+              <p class="kicker">01 &middot; Workflow</p>
+              <h3>Video editing checklist</h3>
+              <p>A simple pass-by-pass checklist for moving from rough cut to a clean, finished export.</p>
+              <a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Video%20Editing%20Checklist">Get the checklist &rarr;</a>
+            </article>
+            <article class="service toolkit-card">
+              <p class="kicker">02 &middot; Planning</p>
+              <h3>Content planning template</h3>
+              <p>Turn loose ideas into a repeatable rhythm of hooks, formats and publish-ready videos.</p>
+              <a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Content%20Planning%20Template">Get the template &rarr;</a>
+            </article>
+            <article class="service toolkit-card">
+              <p class="kicker">03 &middot; Colour</p>
+              <h3>Colour grading starter guide</h3>
+              <p>A practical order of operations for getting from a flat image to a confident, consistent look in DaVinci Resolve.</p>
+              <a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Colour%20Grading%20Guide">Get the guide &rarr;</a>
+            </article>
+          </div>
+          <div class="toolkit-note">
+            <p class="kicker">Want hands-on help instead?</p>
+            <p>I&rsquo;m building this library around the decisions that make the biggest difference in a real edit. If you&rsquo;d rather hand off the timeline, you can test the fit with a $20 sample edit (credited to your first package).</p>
+            <a class="link-cta" href="/contact?package=sample-edit" data-hire-cta="toolkit_sample">Request a $20 sample edit &rarr;</a>
+            <a class="link-cta" href="/contact" style="margin-left:20px">Suggest a resource &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="foot-row">
+        <span class="footer-brand"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/remi-visuals-mark-dark.png" /><img src="/assets/remi-visuals-mark.png" alt="" width="36" height="36" aria-hidden="true" /></picture><span>&copy; <span id="year"></span> Remi Visuals</span></span>
+        <nav aria-label="Footer links" style="display:flex;gap:16px">
+          <a href="/">Home</a>
+          <a href="/portfolio">Portfolio</a>
+          <a href="/services">Services</a>
+          <a href="/blog/">Blog</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/sitemap">Sitemap</a>
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/abdullah-salako-aderemi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://x.com/remmivisuals" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.youtube.com/@aderemi.salako" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.instagram.com/aderemi.salako/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
 </html>

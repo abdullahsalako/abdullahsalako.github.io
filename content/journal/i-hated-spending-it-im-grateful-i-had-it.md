@@ -7,8 +7,9 @@ tag: Essay
 dek: I’m learning how to be antifragile
 description: I’m learning how to be antifragile
 cover: /assets/journal/i-hated-spending-it-im-grateful-i-had-it/cover.webp
+coverAlt: A damaged car on a quiet road at night
 readTime: 3 min read
-footnote: '[Read this article on Substack](https://salakoaderemi.substack.com/p/i-hated-spending-it-but-im-grateful)'
+sourceUrl: 'https://salakoaderemi.substack.com/p/i-hated-spending-it-but-im-grateful'
 ---
 
 <picture>

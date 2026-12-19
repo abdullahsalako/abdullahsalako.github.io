@@ -27,7 +27,7 @@ function files(dir, test, out = []) {
 // Public pages: everything except redirect stubs, the CMS, demos and the experiments folder.
 const pages = files('.', (f) => f.endsWith('.html') && !/^(admin|journal|experiments|addons|tools\/node_modules)\b/.test(f) && !f.startsWith('google'))
   .map((f) => f.replace(/^\.\//, ''));
-const redirectStubs = ['article.html', 'notices.html'];
+const redirectStubs = ['article.html', 'notices.html', 'blog/i-hated-spending-it-but-im-grateful/index.html'];
 
 console.log('JavaScript syntax');
 for (const f of ['script.js', 'intro.js', ...files('addons', (x) => x.endsWith('.js')), ...files('tools', (x) => x.endsWith('.mjs') && !x.includes('node_modules'))]) {

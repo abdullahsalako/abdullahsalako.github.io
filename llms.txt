@@ -1,19 +1,32 @@
 # Aderemi Salako — Remi Visuals
 
-> Official portfolio and blog of Aderemi Salako (Remi Visuals), a video editor and colourist based in Nigeria, working remotely with clients worldwide. Cinematic video editing, DaVinci Resolve colour grading, motion design, creative direction and social content.
+> Official portfolio and blog of Aderemi Salako (Remi Visuals), a video editor and DaVinci Resolve colourist based in Nigeria, working remotely with clients worldwide. Cinematic video editing, DaVinci Resolve colour grading, AI video pipeline finishing, motion design, creative direction and social content.
 
 ## Pages
 
 - [Home](https://aderemisalako.me/): Who I am, selected work and how to hire me
-- [Portfolio](https://aderemisalako.me/portfolio): Selected video editing and colour work
+- [Portfolio](https://aderemisalako.me/portfolio): Selected video editing, colour grading and photography work
+- [All Films](https://aderemisalako.me/films): Full video portfolio gallery
+- [All Photography](https://aderemisalako.me/photography): Full photography gallery
 - [Red Eye Effect](https://aderemisalako.me/work/red-eye-effect/): Case study — a cinematic colour study graded in DaVinci Resolve
-- [Services](https://aderemisalako.me/services): YouTube editing, short-form video, DaVinci Resolve colour grading and content strategy
-- [About](https://aderemisalako.me/about): Background and approach
-- [Contact](https://aderemisalako.me/contact): Hire me for editing or colour work — hello@aderemisalako.me
+- [Real Estate Property Tour](https://aderemisalako.me/work/real-estate-property-tour/): Case study — vertical short-form architectural video edit
+- [Services & Pricing](https://aderemisalako.me/services): YouTube editing, short-form video, DaVinci Resolve colour grading, AI video pipeline and content strategy
+- [YouTube Video Editing](https://aderemisalako.me/services/youtube-video-editing/): Dedicated service page for long-form YouTube creators and brands
+- [Creator Toolkit](https://aderemisalako.me/toolkit): Free video editing checklists, content planning templates and colour grading starter guides
+- [About](https://aderemisalako.me/about): Background, approach, tools and downloadable CV
+- [Contact](https://aderemisalako.me/contact): Hire me or request a sample edit — hello@aderemisalako.me
+
+## Pricing & Packages (USD)
+
+- [Paid sample edit](https://aderemisalako.me/contact?package=sample-edit): $20 (up to 60s test cut, delivered in 24–48h, credited toward first package)
+- [Reel / Short / TikTok](https://aderemisalako.me/contact?package=short-form): $30 per vertical video
+- [Colour grading only](https://aderemisalako.me/contact?package=colour-grading): $60 per video in DaVinci Resolve
+- [Long-form YouTube](https://aderemisalako.me/contact?package=youtube): $150 (up to 15 minutes, 2 revision rounds)
+- [AI video pipeline & generation](https://aderemisalako.me/contact?package=ai-video): from $120/min (scene/character continuity, Fusion compositing & Resolve grade)
+- [Monthly retainer](https://aderemisalako.me/contact?package=retainer): from $400/month (dedicated weekly editing & grading capacity)
 
 ## Blog
 
-- [I Hated Spending It but I’m Grateful I Had It.](https://aderemisalako.me/blog/i-hated-spending-it-but-im-grateful/): I’m learning how to be more antifragile
 - [I Hated Spending It but I’m Grateful I Had It.](https://aderemisalako.me/blog/i-hated-spending-it-im-grateful-i-had-it/): I’m learning how to be antifragile
 - [There Is No Light at the End of the Tunnel](https://aderemisalako.me/blog/there-is-no-light-at-the-end-of-the-tunnel/): Stop waiting to be happy
 - [The DaVinci Resolve Node Workflow for Cinematic Skin Tones](https://aderemisalako.me/blog/node-workflow/): How I build a DaVinci Resolve node tree for cinematic skin tones: exposure balance, LOG transform, parallel HSL isolation and a soft grain overlay.
