@@ -237,7 +237,7 @@ function writeLlms(published) {
   const posts = published.map((p) => `- [${p.title}](${p.url}): ${p.description}`).join('\n');
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# ${AUTHOR} — Remi Visuals
 
-> Official portfolio and blog of ${AUTHOR} (Remi Visuals), a video editor and DaVinci Resolve colourist based in Nigeria, working remotely with clients worldwide. Cinematic video editing, DaVinci Resolve colour grading, AI video pipeline finishing, motion design, creative direction and social content.
+> Official portfolio and blog of ${AUTHOR} (Remi Visuals), a video editor, AI VFX director and content strategist based in Nigeria, working remotely with clients worldwide. Cinematic video editing, AI video pipeline & VFX direction, DaVinci Resolve colour grading, motion design, creative direction and social content.
 
 ## Pages
 
