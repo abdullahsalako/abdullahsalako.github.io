@@ -8,6 +8,7 @@
 - [Portfolio](https://aderemisalako.me/portfolio): Selected video editing, colour grading and photography work
 - [All Films](https://aderemisalako.me/films): Full video portfolio gallery
 - [All Photography](https://aderemisalako.me/photography): Full photography gallery
+- [Hollywood Dance Intensive](https://aderemisalako.me/work/hollywood-dance-intensive/): Case study — 1:45 event promo and campaign film cut in DaVinci Resolve for @ayhollywood
 - [Red Eye Effect](https://aderemisalako.me/work/red-eye-effect/): Case study — a cinematic colour study graded in DaVinci Resolve
 - [Real Estate Property Tour](https://aderemisalako.me/work/real-estate-property-tour/): Case study — vertical short-form architectural video edit
 - [Services & Pricing](https://aderemisalako.me/services): YouTube editing, short-form video, DaVinci Resolve colour grading, AI video pipeline and content strategy

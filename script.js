@@ -52,6 +52,14 @@ if (navToggle && navPanel) {
    work/red-eye-effect/index.html). The rest are concept treatments shown through
    the noindex project.html template until they have real footage and a page. */
 var projects = [
+  { slug: 'Hollywood Dance Intensive', title: 'Hollywood Dance Intensive', cat: 'Campaign · Event Promo · 2026', meta: 'Event Promo · 2026',
+    desc: 'A 1:45 event promo and campaign edit cut in DaVinci Resolve from 14 GB of raw camp footage for choreographer @ayhollywood.',
+    url: '/work/hollywood-dance-intensive/', youtube: '6XPEkn2d2XA',
+    poster: '/assets/hollywood-dance-intensive-poster.webp', thumb: '/assets/showreel/hollywood-dance-intensive-square.webp',
+    role: 'Story edit · sound design · typography · colour', focus: 'Event promo & campaign film', deliverable: '1:45 film (16:9 & 9:16)',
+    brief: 'Distill over two hours of raw camp footage into a high-converting 1:45 promo for Austin and Miami dance intensives.',
+    approach: 'Lead with raw personality and coaching cues before any sales pitch, cut peak performance to the beat, then pivot to community and emotion before a monochrome poster end card.',
+    outcome: 'A modular 1:45 campaign film with swappable city hooks and cohesive sound and colour across mixed mobile cameras.' },
   { slug: 'Cinematic Color', title: 'How to Get Cinematic Color Every Time', cat: 'YouTube · DaVinci Resolve · 2026', meta: 'YouTube · 2026',
     desc: 'A practical DaVinci Resolve breakdown of how colour shapes emotion, from accurate starting points to cinematic feeling.',
     url: 'https://youtu.be/mcZkpyXRezI', youtube: 'mcZkpyXRezI',
@@ -219,8 +227,9 @@ var lastFocused = null;
       lbMeta.textContent = item.cat;
       lbLink.hidden = false;
       lbLink.href = item.url || '/project?project=' + encodeURIComponent(item.slug);
-      lbLink.textContent = item.youtube ? 'Watch on YouTube →' : 'Read the full case study →';
-      if (item.youtube) {
+      var isExternal = /^https?:\/\//.test(lbLink.href);
+      lbLink.textContent = isExternal && item.youtube ? 'Watch on YouTube →' : 'Read the full case study →';
+      if (isExternal) {
         lbLink.target = '_blank';
         lbLink.rel = 'noopener noreferrer';
       } else {

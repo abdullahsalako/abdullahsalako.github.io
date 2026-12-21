@@ -245,6 +245,7 @@ function writeLlms(published) {
 - [Portfolio](${SITE}/portfolio): Selected video editing, colour grading and photography work
 - [All Films](${SITE}/films): Full video portfolio gallery
 - [All Photography](${SITE}/photography): Full photography gallery
+- [Hollywood Dance Intensive](${SITE}/work/hollywood-dance-intensive/): Case study — 1:45 event promo and campaign film cut in DaVinci Resolve for @ayhollywood
 - [Red Eye Effect](${SITE}/work/red-eye-effect/): Case study — a cinematic colour study graded in DaVinci Resolve
 - [Real Estate Property Tour](${SITE}/work/real-estate-property-tour/): Case study — vertical short-form architectural video edit
 - [Services & Pricing](${SITE}/services): YouTube editing, short-form video, DaVinci Resolve colour grading, AI video pipeline and content strategy
