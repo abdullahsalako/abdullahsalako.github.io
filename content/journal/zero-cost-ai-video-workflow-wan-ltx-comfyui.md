@@ -3,106 +3,112 @@ title: My Zero Cost AI Video Workflow With Wan LTX and ComfyUI
 slug: zero-cost-ai-video-workflow-wan-ltx-comfyui
 status: published
 date: 2026-12-24
-tag: AI Tools
-seoTitle: My Zero Cost AI Video Workflow With Wan LTX and ComfyUI
-description: 'AI video tools change fast.'
+updated: 2026-12-25
+category: AI Video Workflows
+tag: AI Video Workflows
+seoTitle: Zero Cost AI Video Workflow With Wan, LTX and ComfyUI
+description: A practical step by step zero cost AI video workflow using reference frames, Wan and LTX models in ComfyUI, compute discipline, and DaVinci Resolve finishing.
 section: AI video
-dek: ''
-excerpt: 'AI video tools change fast.'
+dek: How I plan shots, lock visual continuity, test motion cheaply in ComfyUI with Wan and LTX, and finish everything like a filmmaker in DaVinci Resolve.
+excerpt: Chasing paid AI video tools burns budget fast. Here is the exact zero cost workflow I use to plan shots, lock reference frames, test motion with Wan and LTX in ComfyUI, and finish sequences inside DaVinci Resolve.
 cover: /assets/hollywood-dance-intensive-poster.jpg
+coverAlt: Production frame representing post production and finishing workflow by Aderemi Abdullah Salako
 coverPosition: ''
-footnote: See finished work in the [Hollywood Dance Intensive campaign film](/work/hollywood-dance-intensive/), or read about my [AI video services](/services).
-readTime: 3 min read
+footnote: Explore my finished editing and visual work in the [portfolio](/portfolio), grab free planning templates from the [Creator Toolkit](/toolkit), or [get in touch](/contact) about an AI video project.
+readTime: ''
 sourceUrl: ''
-updated: ''
 ---
 
-Aderemi Salako is a video editor and colourist based in Nigeria and working remotely worldwide. He has six years of editing experience.
+AI video models change almost every week, which makes it easy to spend more time testing new hype than finishing a single coherent piece.
 
-AI video tools change fast.
+A calm, repeatable workflow matters far more than chasing every paid subscription. When you work with zero cost open source tools and limited free compute, discipline becomes your biggest advantage.
 
-A calm workflow matters more than chasing every new release.
+Over the last few years of combining visual effects direction with my six years in video editing and colour grading, I have settled on a clear pipeline using ComfyUI with open video models like Wan and LTX, followed by real editorial finishing in DaVinci Resolve.
 
-I build shots in a clear order.
+## Why zero cost workflows require stronger planning
 
-First comes the idea in one sentence.
+Paid cloud platforms encourage guessing. You type a vague prompt, hit generate ten times, and hope one clip looks usable.
 
-If I cannot say the shot plainly, the prompt will wander.
+When you run locally on modest GPU VRAM or rely on free tier compute sessions, random guessing wastes hours. Planning every shot before opening ComfyUI cuts failed generations dramatically and produces clips that actually cut together as a sequence.
 
-Next comes a reference frame.
+<figure>
+  <img src="/assets/journal/zero-cost-ai-video-workflow-wan-ltx-comfyui/wan-ltx-comfyui-pipeline.webp" alt="Four stage zero cost AI video pipeline: Stage 01 Shot Brief, Stage 02 Reference Frame, Stage 03 Wan and LTX Test in ComfyUI, and Stage 04 DaVinci Resolve Finish" width="1200" height="675" loading="lazy" decoding="async" />
+  <figcaption>The four stage pipeline I follow so open video models serve a real story instead of generating disconnected clips.</figcaption>
+</figure>
 
-The frame locks face, outfit, light and mood.
+## Step by step zero cost AI video workflow
 
-That lock saves time later.
+### Step 1: Write every shot in one plain sentence
 
-Continuity is the hard part of AI video.
+Before generating a single image, I write a shot list where each shot fits inside one plain sentence.
 
-A face can drift.
+That sentence names four things: the subject, the action, the lighting direction, and one simple camera movement. If I cannot state the shot clearly in plain English, the prompt will wander and produce unstable motion.
 
-A room can change shape.
+I avoid stacking five visual styles and three camera moves into one prompt. One clean camera move, such as a slow push in or a locked tripod frame, almost always outperforms a complex orbital pan.
 
-Light can jump between shots.
+### Step 2: Lock a reference frame first
 
-Reference frames reduce that drift.
+Continuity is the hardest problem in AI video. Without an anchor, a character's face drifts, clothing textures morph, and lighting jumps between shots.
 
-ComfyUI gives me control over the steps.
+To control drift, I build image to video shots rather than relying on pure text to video. I generate or photograph a clean still reference frame first that locks the subject, wardrobe, room geometry, and colour palette.
 
-Wan and LTX give me motion options.
+When the still looks right, I inspect hands, eyes, and background lines before moving to motion. Fixing a flaw in a still frame takes seconds; fixing it after video generation wastes an entire render.
 
-I test small before I render long.
+### Step 3: Choose between Wan and LTX based on the shot
 
-A short test shows whether the movement feels alive.
+Both Wan and LTX have clear strengths inside ComfyUI.
 
-A short test also protects compute.
+I reach for LTX when I need fast motion exploration, quick rhythm tests, or lightweight iterations to check whether a camera blocking idea works at all. Its speed lets me test framing without burning my whole compute window.
 
-Zero cost work needs discipline.
+I reach for Wan when I need richer image to video fidelity, steadier facial identity, or more natural cloth and lighting response for hero shots. Using LTX for fast blocking tests and Wan for final hero renders keeps zero cost workflows practical.
 
-Free tiers are useful.
+### Step 4: Test small before rendering full length
 
-Free tiers are also limited.
+Inside ComfyUI, I never start at maximum resolution and maximum frame count.
 
-I plan shots before I generate.
+I run a short, lower resolution test render first with fewer sampling steps. That quick preview tells me immediately whether the motion physics feel natural, whether limbs bend correctly, and whether the camera respects the prompt.
 
-I keep prompts specific.
+Only when the motion seed works do I scale resolution and step count for the final take, saving the exact ComfyUI workflow JSON alongside the rendered clip so I can reproduce or adjust it later.
 
-I save settings that work.
+<figure>
+  <img src="/assets/journal/zero-cost-ai-video-workflow-wan-ltx-comfyui/reference-frame-continuity-grid.webp" alt="Continuity control grid showing four locks: Identity Anchor, Light Direction, Motion Budget of 2 to 4 seconds with one camera move, and Structured File Naming with saved JSON workflows" width="1200" height="675" loading="lazy" decoding="async" />
+  <figcaption>Four continuity locks that prevent visual drift and keep free tier generations organized for editing.</figcaption>
+</figure>
 
-I name files so I can find them again.
+### Step 5: Organize files and finish in DaVinci Resolve
 
-The edit still happens in DaVinci Resolve.
+A generated clip on its own is not a film. Craft returns on the timeline.
 
-AI can generate a shot.
+I name every render clearly by scene, shot, model, and version, such as `SC01_SH02_wan_v03.mp4`. Then I bring the selected takes into DaVinci Resolve.
 
-Editing gives the shot meaning.
+In Resolve, I trim out the shaky first or last frames where AI motion often warps, conform frame rates to one consistent timeline cadence, clean up small artifacts in Fusion if needed, grade every shot under a unified colour tree, lay fine film grain over the whole sequence, and build full sound design from scratch.
 
-Colour gives the sequence unity.
+For a deeper look at blending AI renders cleanly with live camera shots, see my follow up guide on [matching ComfyUI Wan and LTX shots in DaVinci Resolve](/blog/comfyui-wan-ltx-continuity-davinci-resolve/).
 
-Sound gives the scene weight.
+## Decision rules I actually use
 
-That is where craft returns.
+- **Keep AI shots short.** Most generated clips look strongest between two and four seconds. Cutting cleanly before motion degrades hides model limits naturally.
+- **Give each shot one motion job.** Either the camera moves gently or the subject moves clearly. Asking for both at once increases morphing.
+- **Save every working ComfyUI JSON.** Never rely on memory for seeds, sampler settings, or CFG values.
+- **Sound sells realism more than resolution.** Adding grounded room tone, subtle cloth rustle, and realistic ambient sound makes a 720p or 1080p clip feel far more believable than silent 4K upscaling.
+- **Disclose AI content clearly where platforms ask.** Transparency protects audience and client trust over the long run.
 
-A generated clip on its own is not a film.
+## Common mistakes that waste compute
 
-A sequence with rhythm can become one.
+1. **Prompting long ten second continuous actions.** Open models lose geometric memory over long single takes. Break the beat into three short shots cut together on rhythm.
+2. **Skipping reference frames on character shots.** Text to video alone almost always shifts facial structure from shot to shot.
+3. **Leaving default AI sharpness untouched.** Generated clips often have an overly crisp digital edge that clashes with real lenses. Softening micro contrast slightly and adding shared grain in Resolve unifies the sequence.
+4. **Forgetting to back up workflow metadata.** Losing the JSON or seed makes client revisions impossible later.
 
-I also label AI work where a platform asks for it.
+If you want free planning templates for organizing shots and post production passes, visit the [Creator Toolkit](/toolkit). You can also view my work in the [portfolio](/portfolio) or [contact me](/contact) if you need help directing, compositing, and finishing an AI assisted video project.
 
-Honesty protects trust.
+## Zero cost AI video workflow checklist
 
-Trust matters more than a quick view.
-
-The workflow is simple to state.
-
-Plan the story.
-
-Lock the look.
-
-Generate with care.
-
-Edit with restraint.
-
-Finish like a filmmaker.
-
-That order keeps cost low.
-
-That order also keeps quality in my hands.
+- Every shot is written as one plain sentence with subject, action, light, and one camera move.
+- A clean reference still locks face, outfit, lighting direction, and palette before motion generation.
+- Fast low resolution tests confirm movement physics before committing to full quality renders.
+- Working ComfyUI JSON workflows, seeds, and model versions are saved next to the footage.
+- Files use consistent scene, shot, model, and version naming before import.
+- Unstable head or tail frames are trimmed cleanly in DaVinci Resolve.
+- Unified colour grading, shared grain, and full sound design tie all shots into one coherent edit.
+- Platform AI disclosure requirements are checked before publishing.

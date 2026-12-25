@@ -7,28 +7,84 @@
     <description>Notes on craft — colour, pacing, and process — from Aderemi Salako.</description>
     <language>en</language>
     <item>
+      <title>How I Design Captions for Short Videos So People Read Without Leaving</title>
+      <link>https://aderemisalako.me/blog/captions-short-videos-retention/</link>
+      <guid isPermaLink="true">https://aderemisalako.me/blog/captions-short-videos-retention/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Video Editing</category>
+      <description>A practical DaVinci Resolve workflow for designing readable short form captions with safe zones, line length rules, transient timing, and visual restraint.</description>
+    </item>
+    <item>
+      <title>Matching ComfyUI Wan and LTX Shots With Camera Footage in DaVinci Resolve</title>
+      <link>https://aderemisalako.me/blog/comfyui-wan-ltx-continuity-davinci-resolve/</link>
+      <guid isPermaLink="true">https://aderemisalako.me/blog/comfyui-wan-ltx-continuity-davinci-resolve/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <category>AI Video Workflows</category>
+      <description>How to blend ComfyUI Wan and LTX AI video generations with live camera footage in DaVinci Resolve using frame rate conforming, Fusion cleanup, colour, and grain.</description>
+    </item>
+    <item>
+      <title>Cutting Raw Camp Footage Into a 105 Second Event Promo: Hollywood Dance Intensive Breakdown</title>
+      <link>https://aderemisalako.me/blog/hollywood-dance-intensive-edit-breakdown/</link>
+      <guid isPermaLink="true">https://aderemisalako.me/blog/hollywood-dance-intensive-edit-breakdown/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Case Study</category>
+      <description>A behind the scenes editing breakdown of how I shaped 14 GB of raw dance camp footage into a 1:45 modular event promo in DaVinci Resolve for @ayhollywood.</description>
+    </item>
+    <item>
+      <title>How I Protect and Match Skin Tones Across Mixed Cameras in DaVinci Resolve</title>
+      <link>https://aderemisalako.me/blog/match-protect-skin-tones-mixed-cameras-resolve/</link>
+      <guid isPermaLink="true">https://aderemisalako.me/blog/match-protect-skin-tones-mixed-cameras-resolve/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Colour Grading</category>
+      <description>How to match iPhone, Android, and mirrorless footage in DaVinci Resolve so skin tones stay natural and consistent across every cut without breaking 8 bit files.</description>
+    </item>
+    <item>
+      <title>How I Review a Video Cut Before Client Delivery</title>
+      <link>https://aderemisalako.me/blog/pre-delivery-video-review-checklist/</link>
+      <guid isPermaLink="true">https://aderemisalako.me/blog/pre-delivery-video-review-checklist/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Creative Process</category>
+      <description>My four pass quality control process before delivering any video edit: muted visual check, eyes closed audio pass, colour continuity check, and exported file review.</description>
+    </item>
+    <item>
+      <title>How Clients Can Prepare Footage and Briefs Before Sending Files to an Editor</title>
+      <link>https://aderemisalako.me/blog/prepare-footage-briefs-video-editor/</link>
+      <guid isPermaLink="true">https://aderemisalako.me/blog/prepare-footage-briefs-video-editor/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Creative Process</category>
+      <description>A practical client handoff guide covering clean folder structure, avoiding chat app compression, audio files, brand assets, and clear briefs for faster edits.</description>
+    </item>
+    <item>
+      <title>How I Build Sound Design for Short Videos in DaVinci Resolve Fairlight</title>
+      <link>https://aderemisalako.me/blog/sound-design-short-videos-fairlight/</link>
+      <guid isPermaLink="true">https://aderemisalako.me/blog/sound-design-short-videos-fairlight/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Video Editing</category>
+      <description>Step by step Fairlight audio workflow for short form videos: dialogue cleanup, room tone bridges, subtle sound effects, music ducking, and phone speaker checks.</description>
+    </item>
+    <item>
       <title>How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin</title>
       <link>https://aderemisalako.me/blog/cinematic-colour-davinci-resolve-skin/</link>
       <guid isPermaLink="true">https://aderemisalako.me/blog/cinematic-colour-davinci-resolve-skin/</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
-      <category>Colour Grade Note</category>
-      <description>Most weak colour grades fail in the same place.</description>
+      <category>Colour Grading</category>
+      <description>A step by step DaVinci Resolve colour grading workflow for natural skin tones, clean contrast, scope checks, common mistakes, and a repeatable node tree.</description>
     </item>
     <item>
       <title>How I Pace a Short Video So People Keep Watching</title>
       <link>https://aderemisalako.me/blog/pace-short-video-retention/</link>
       <guid isPermaLink="true">https://aderemisalako.me/blog/pace-short-video-retention/</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
-      <category>Editing Note</category>
-      <description>A short video has no time to waste.</description>
+      <category>Video Editing</category>
+      <description>A practical step by step editing workflow for pacing Reels, TikToks, and Shorts using hook clarity, cut rhythm, J and L cuts, silence, and sound tests.</description>
     </item>
     <item>
       <title>My Zero Cost AI Video Workflow With Wan LTX and ComfyUI</title>
       <link>https://aderemisalako.me/blog/zero-cost-ai-video-workflow-wan-ltx-comfyui/</link>
       <guid isPermaLink="true">https://aderemisalako.me/blog/zero-cost-ai-video-workflow-wan-ltx-comfyui/</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>AI video tools change fast.</description>
+      <category>AI Video Workflows</category>
+      <description>A practical step by step zero cost AI video workflow using reference frames, Wan and LTX models in ComfyUI, compute discipline, and DaVinci Resolve finishing.</description>
     </item>
     <item>
       <title>I Hated Spending It but I’m Grateful I Had It.</title>
@@ -51,7 +107,7 @@
       <link>https://aderemisalako.me/blog/node-workflow/</link>
       <guid isPermaLink="true">https://aderemisalako.me/blog/node-workflow/</guid>
       <pubDate>Tue, 15 Sep 2026 09:00:00 GMT</pubDate>
-      <category>Colour Grade Note</category>
+      <category>Colour Grading</category>
       <description>How I build a DaVinci Resolve node tree for cinematic skin tones: exposure balance, LOG transform, parallel HSL isolation and a soft grain overlay.</description>
     </item>
     <item>

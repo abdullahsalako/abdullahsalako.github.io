@@ -587,6 +587,39 @@ if (enquiryForm) enquiryForm.addEventListener('submit', async function (event) {
   });
 })();
 
+/* ---------- blog category filters (blog/index.html) ---------- */
+(function () {
+  var bar = document.querySelector('.blog-filters');
+  if (!bar) return;
+  var buttons = Array.prototype.slice.call(bar.querySelectorAll('.blog-filter-btn'));
+  var rows = Array.prototype.slice.call(document.querySelectorAll('.journal-list .journal-row'));
+  var status = document.getElementById('blog-filter-status');
+  if (!buttons.length || !rows.length) return;
+
+  function apply(cat) {
+    var shown = 0;
+    rows.forEach(function (row) {
+      var match = cat === 'all' || row.getAttribute('data-category') === cat;
+      row.hidden = !match;
+      if (match) shown += 1;
+    });
+    buttons.forEach(function (btn) {
+      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-filter') === cat));
+    });
+    if (status) {
+      status.textContent = cat === 'all'
+        ? 'Showing all ' + shown + ' posts'
+        : 'Showing ' + shown + ' post' + (shown === 1 ? '' : 's') + ' in ' + cat;
+    }
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      apply(btn.getAttribute('data-filter') || 'all');
+    });
+  });
+})();
+
 /* ---------- scroll reveal (runs last so dynamically-inserted .reveal elements, e.g. the work index rows, are included) ---------- */
 (function () {
   var targets = document.querySelectorAll('.reveal');

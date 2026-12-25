@@ -7,62 +7,72 @@
     <meta name="theme-color" content="#f4f0e8" />
     <script src="/analytics.js" defer></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3715028213773042" crossorigin="anonymous"></script>
-    <meta name="description" content="Most weak colour grades fail in the same place." />
-    <title>How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin</title>
+    <meta name="description" content="A step by step DaVinci Resolve colour grading workflow for natural skin tones, clean contrast, scope checks, common mistakes, and a repeatable node tree." />
+    <title>Cinematic Colour in DaVinci Resolve Without Crushing Skin</title>
     <link rel="canonical" href="https://aderemisalako.me/blog/cinematic-colour-davinci-resolve-skin/" />
     <link rel="alternate" type="application/rss+xml" title="Remi Visuals Blog" href="/feed.xml" />
     <meta property="og:title" content="How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin" />
-    <meta property="og:description" content="Most weak colour grades fail in the same place." />
+    <meta property="og:description" content="A step by step DaVinci Resolve colour grading workflow for natural skin tones, clean contrast, scope checks, common mistakes, and a repeatable node tree." />
     <meta property="og:type" content="article" />
     <meta property="article:published_time" content="2026-12-24" />
+    <meta property="article:modified_time" content="2026-12-25" />
     <meta property="article:author" content="https://aderemisalako.me/about" />
     <meta property="og:url" content="https://aderemisalako.me/blog/cinematic-colour-davinci-resolve-skin/" />
     <meta property="og:site_name" content="Remi Visuals" />
     <meta property="og:image" content="https://aderemisalako.me/assets/red-eye-effect-poster.jpg" />
     <meta property="og:image:secure_url" content="https://aderemisalako.me/assets/red-eye-effect-poster.jpg" />
-    <meta property="og:image:type" content="image/webp" />
-    <meta property="og:image:width" content="1672" />
-    <meta property="og:image:height" content="941" />
-    <meta property="og:image:alt" content="Cover image for How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Close up frame from the Red Eye Effect colour grading study by Aderemi Abdullah Salako" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin" />
-    <meta name="twitter:description" content="Most weak colour grades fail in the same place." />
+    <meta name="twitter:description" content="A step by step DaVinci Resolve colour grading workflow for natural skin tones, clean contrast, scope checks, common mistakes, and a repeatable node tree." />
     <meta name="twitter:image" content="https://aderemisalako.me/assets/red-eye-effect-poster.jpg" />
-    <meta name="twitter:image:alt" content="Cover image for How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin" />
+    <meta name="twitter:image:alt" content="Close up frame from the Red Eye Effect colour grading study by Aderemi Abdullah Salako" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Caveat:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/styles.css" />
-    <link rel="stylesheet" href="/theme.css?v=13" />
+    <link rel="stylesheet" href="/theme.css?v=15" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin",
-  "description": "Most weak colour grades fail in the same place.",
+  "description": "A step by step DaVinci Resolve colour grading workflow for natural skin tones, clean contrast, scope checks, common mistakes, and a repeatable node tree.",
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-25",
   "image": "https://aderemisalako.me/assets/red-eye-effect-poster.jpg",
   "url": "https://aderemisalako.me/blog/cinematic-colour-davinci-resolve-skin/",
   "mainEntityOfPage": "https://aderemisalako.me/blog/cinematic-colour-davinci-resolve-skin/",
-  "articleSection": "Colour grading",
+  "articleSection": "Colour Grading",
   "inLanguage": "en",
   "author": {
     "@type": "Person",
     "@id": "https://aderemisalako.me/#person",
-    "name": "Aderemi Salako",
+    "name": "Aderemi Abdullah Salako",
+    "alternateName": [
+      "Aderemi Salako",
+      "Aderemi A. Salako",
+      "Remi Visuals"
+    ],
+    "jobTitle": "Video editor, colourist and VFX artist",
+    "homeLocation": {
+      "@type": "Country",
+      "name": "Nigeria"
+    },
     "url": "https://aderemisalako.me/about"
   },
   "publisher": {
     "@type": "Person",
     "@id": "https://aderemisalako.me/#person",
-    "name": "Aderemi Salako"
+    "name": "Aderemi Abdullah Salako",
+    "url": "https://aderemisalako.me/"
   }
 }
     </script>
     <link rel="stylesheet" href="/addons/addons.css?v=2" />
     <script src="/addons/addons.js?v=2" data-ao="cursor,progress" defer></script>
-    <script src="/script.js?v=9" defer></script>
+    <script src="/script.js?v=10" defer></script>
     <link rel="icon" type="image/png" href="/portrait-favicon.png" />
   <link rel="apple-touch-icon" href="/portrait-favicon.png" />
 </head>
@@ -77,15 +87,10 @@
           <nav class="site-nav" aria-label="Primary">
             <a href="/services">Services</a>
             <a href="/services#pricing">Pricing</a>
-            <a href="/toolkit">Creator Toolkit</a>
-            <details class="nav-dropdown">
-              <summary>About <span aria-hidden="true">⌄</span></summary>
-              <div class="nav-dropdown-menu">
-                <a href="/about">About Me</a>
-                <a href="/blog/">Blog</a>
-              </div>
-            </details>
             <a href="/portfolio">Portfolio</a>
+            <a href="/blog/">Blog</a>
+            <a href="/toolkit">Creator Toolkit</a>
+            <a href="/about">About</a>
           </nav>
           <div class="nav-actions">
             <div class="nav-social" aria-label="Social media">
@@ -105,66 +110,99 @@
           <a class="back-link" href="/blog/">&larr; Back to the Blog</a>
           <article data-post-slug="cinematic-colour-davinci-resolve-skin" data-post-title="How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin">
           <div class="article-head">
-            <p class="kicker">Colour Grade Note</p>
+            <p class="kicker">Colour Grading</p>
             <h1>How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin</h1>
+            <p class="article-dek">A disciplined order of operations for building depth, contrast, and mood in DaVinci Resolve while keeping faces natural across every cut.</p>
             <div class="article-meta">
               <time datetime="2026-12-24">24 Dec 2026</time>
-              <span>Aderemi A. Salako</span>
-              <span>3 min read</span>
+              <span>Aderemi Abdullah Salako</span>
+              <span>7 min read</span>
             </div>
           </div>
+          <nav class="article-toc" aria-label="Article sections"><p>In this article</p><ol><li><a href="#section-why-skin-fails-first-in-a-colour-grade">Why skin fails first in a colour grade</a></li><li><a href="#section-my-step-by-step-davinci-resolve-node-order">My step by step DaVinci Resolve node order</a></li><li><a href="#section-decision-rules-i-actually-use-while-grading">Decision rules I actually use while grading</a></li><li><a href="#section-common-mistakes-that-ruin-skin-tones">Common mistakes that ruin skin tones</a></li><li><a href="#section-practical-pre-export-colour-checklist">Practical pre export colour checklist</a></li></ol></nav>
           <div class="article-body">
-            <p>Aderemi Salako is a video editor and colourist based in Nigeria and working remotely worldwide. He has six years of editing experience.</p>
-            <p>Most weak colour grades fail in the same place.</p>
-            <p>The skin goes orange.</p>
-            <p>The shadows go muddy.</p>
-            <p>The highlights clip before the scene feels rich.</p>
-            <p>Cinematic colour is not a filter you drop on top.</p>
-            <p>It is a series of small decisions in the right order.</p>
-            <p>I start with exposure before I touch style.</p>
-            <p>If the shot is too dark, no look will save it.</p>
-            <p>If the shot is too bright, contrast will only make it harsh.</p>
-            <p>I balance the image first.</p>
-            <p>White should look clean where the scene needs clean white.</p>
-            <p>Black should hold detail where the story needs detail.</p>
-            <p>Then I set contrast with care.</p>
-            <p>Contrast gives shape.</p>
-            <p>Too much contrast steals life from faces.</p>
-            <p>I watch the skin while I work.</p>
-            <p>Skin tells the truth faster than scopes alone.</p>
-            <p>Scopes still matter.</p>
-            <p>They stop me from guessing.</p>
-            <p>They show me when one colour channel is running away from the others.</p>
-            <p>After balance, I shape the mood.</p>
-            <p>Warm light can feel hopeful.</p>
-            <p>Cool light can feel distant.</p>
-            <p>Neither choice is right on its own.</p>
-            <p>The story decides.</p>
-            <p>A dance film can carry energy and glow.</p>
-            <p>A quiet portrait may need restraint.</p>
-            <p>That restraint is where many grades become strong.</p>
-            <p>Selective colour comes late in my process.</p>
-            <p>I protect skin first.</p>
-            <p>Then I guide the eye to the part of the frame that matters.</p>
-            <p>A red detail can pull attention.</p>
-            <p>A soft background can make a face feel closer.</p>
-            <p>The goal is not to show off the grade.</p>
-            <p>The goal is to make the viewer feel the scene before they notice the work.</p>
-            <p>Grain also comes late.</p>
-            <p>Grain can add texture.</p>
-            <p>Grain can also hide a weak image for a short while.</p>
-            <p>I use it with a light hand.</p>
-            <p>Clean footage should still look clean.</p>
-            <p>The final check is simple.</p>
-            <p>I play the shot in motion.</p>
-            <p>A still frame can lie.</p>
-            <p>Motion shows banding.</p>
-            <p>Motion shows flicker.</p>
-            <p>Motion shows when skin changes colour across a cut.</p>
-            <p>Good colour holds across the edit.</p>
-            <p>That is the standard I use for client work and for my own studies.</p>
-            <p class="article-source"><a href="https://salakoaderemi.substack.com/?r=7bt26&amp;utm_campaign=subscribe-page-share-screen&amp;utm_medium=web" target="_blank" rel="noopener">Subscribe to my Substack</a> to get new posts as I write them.<br />See this approach in the <a href="/work/red-eye-effect/">Red Eye Effect colour study</a>, or read about my <a href="/services#colour-grading">colour grading services</a>.</p>
+            <p>Most weak colour grades fail in the exact same place.</p>
+            <p>The shadows turn muddy. The highlights clip before the frame feels rich. Worst of all, skin shifts toward orange, grey, or harsh magenta.</p>
+            <p>After six years of editing and grading in DaVinci Resolve, I have learned that cinematic colour is not a LUT dropped onto a timeline. It is a sequence of calm technical decisions made in a reliable order.</p>
+            <p>When the order is right, you can build deep mood and still protect every face in the scene. When the order is wrong, you spend an hour trying to rescue skin that broke on node one.</p>
+            <h2 id="section-why-skin-fails-first-in-a-colour-grade">Why skin fails first in a colour grade</h2>
+            <p>Viewers may not know what colour space a camera recorded in, yet every viewer notices immediately when a human face looks wrong.</p>
+            <p>Skin carries warm hues in the red and yellow range, right where many stylized film looks push shadows cool and midtones warm. If you add contrast and saturation before balancing exposure and white balance, skin absorbs twice the colour shift of the rest of the image.</p>
+            <p>That problem gets even more obvious on darker complexions when lift is dropped too far, or on bright highlights across the forehead and cheekbones when gain clips early. Protecting skin starts long before you ever touch a qualifier.</p>
+            <figure>
+              <img src="/assets/journal/cinematic-colour-davinci-resolve-skin/resolve-skin-node-tree.webp" alt="Six node DaVinci Resolve colour grading tree showing Exposure, White Balance, CST Working Space, parallel Skin Protect, Mood and Look, and Fine Grain" width="1200" height="675" loading="lazy" decoding="async" />
+              <figcaption>The six node grading order I start from in DaVinci Resolve so technical correction stays separated from mood and texture.</figcaption>
+            </figure>
+            <h2 id="section-my-step-by-step-davinci-resolve-node-order">My step by step DaVinci Resolve node order</h2>
+            <p>I prefer a clean, readable node tree over a complicated graph of twenty tiny adjustments. Every node has one job, which makes revisions fast when a client asks for a warmer or cleaner pass.</p>
+            <h3>Step 1: Normalize exposure before style</h3>
+            <p>On node one, I use the Primaries Wheels or HDR exposure control to place the shot in a healthy brightness range.</p>
+            <p>If the shot is underexposed, no creative look will make it feel cinematic. If the shot is overexposed, adding contrast will flatten the highlights on the face into a chalky patch.</p>
+            <p>I check the Waveform scope while adjusting Lift, Gamma, and Gain. Midtones should sit comfortably in the middle band, blacks should stay anchored without crushing into a flat floor, and specular highlights on skin should keep a smooth rolloff.</p>
+            <h3>Step 2: Fix white balance and tint</h3>
+            <p>Node two handles temperature and tint. I look at the RGB Parade scope and find a neutral reference in the scene, such as a white shirt, a grey wall, or the whites of the eyes.</p>
+            <p>Even if the final film is meant to feel warm, I still neutralize the starting footage first. Starting neutral lets me push warmth intentionally later instead of fighting an uneven green or yellow camera cast from mixed practical lights.</p>
+            <h3>Step 3: Transform into a predictable working space</h3>
+            <p>When grading Log footage from mirrorless or cinema cameras, I place a Color Space Transform on node three to move into DaVinci Wide Gamut and DaVinci Intermediate, with an output transform at the end of the tree to Rec.709 Gamma 2.4.</p>
+            <p>Working in a wide intermediate space makes the contrast, pivot, and colour wheels behave smoothly. If I am grading standard Rec.709 phone footage, I skip the Log input transform and keep my moves gentler so 8 bit banding does not appear in gradients.</p>
+            <h3>Step 4: Build contrast and pivot with restraint</h3>
+            <p>Before adding colour style, I shape tonal contrast. I adjust Contrast together with Pivot so I control where the midpoint of the curve sits.</p>
+            <p>Raising contrast with a low pivot deepens shadows while leaving skin midtones open. Dropping pivot too low drags faces down with the shadows and kills life in the eyes.</p>
+            <h3>Step 5: Protect skin in parallel before shaping the look</h3>
+            <p>Once the base image is balanced, I branch a parallel node pair. One branch shapes the overall scene mood, such as cool shadows or gentle split toning. The second branch protects skin.</p>
+            <p>Rather than relying on an aggressive HSL qualifier that can chatter during motion, I often start with Hue vs Hue and Hue vs Sat curves, or a very soft feathered qualifier with clean denoise and blur radius.</p>
+            <p>Small moves matter here. Rotating skin hue by a couple of degrees or pulling excess saturation by five to ten percent is usually enough to restore a natural look.</p>
+            <figure>
+              <img src="/assets/journal/cinematic-colour-davinci-resolve-skin/vectorscope-skin-tone-check.webp" alt="Scope verification workflow showing Waveform luma balance, RGB Parade channel alignment, Vectorscope skin tone indicator check, and real time playback review" width="1200" height="675" loading="lazy" decoding="async" />
+              <figcaption>The four scope and playback checks I run before locking a grade across a sequence.</figcaption>
+            </figure>
+            <h3>Step 6: Finish with selective focus and light grain</h3>
+            <p>Late in the tree, I use soft Power Windows to guide the viewer toward the subject. Lowering background exposure by a quarter stop does more for depth than pushing saturation across the whole frame.</p>
+            <p>I apply film grain on the final node at low opacity. Grain comes last so it lays an even texture over both the corrected skin and the background, helping clips shot in slightly different lighting feel like they belong to the same world.</p>
+            <p>You can see this restrained selective approach on a finished piece in my <a href="/work/red-eye-effect/">Red Eye Effect colour study</a>, or browse more graded work in my <a href="/portfolio">portfolio</a>.</p>
+            <h2 id="section-decision-rules-i-actually-use-while-grading">Decision rules I actually use while grading</h2>
+            <p>Experience teaches you when to stop turning wheels. These are the practical rules I use on every project.</p>
+            <ul>
+            <li><strong>Zoom out and look away for ten seconds.</strong> Your eyes adapt quickly to warm or magenta casts. Stepping back resets your judgement faster than staring at scopes alone.</li>
+            <li><strong>Check skin cropped tight on the Vectorscope.</strong> Drop a temporary Power Window around a cheek, turn on Highlight mode, and confirm the colour cluster sits near the skin tone indicator line rather than drifting heavily toward orange or green.</li>
+            <li><strong>Grade for the darkest and brightest shots first.</strong> Matching the extremes of a sequence first keeps the middle shots consistent without constant rebalancing.</li>
+            <li><strong>Never use grain to hide broken exposure.</strong> Grain adds subtle texture to a solid image. It cannot fix clipped highlights or noisy shadows.</li>
+            <li><strong>Play every shot in motion before locking.</strong> A still frame hides qualifier flicker, banding in gradients, and skin shifts across head turns.</li>
+            </ul>
+            <h2 id="section-common-mistakes-that-ruin-skin-tones">Common mistakes that ruin skin tones</h2>
+            <p>Most beginners run into the same four traps.</p>
+            <ol>
+            <li><strong>Stacking creative LUTs on unbalanced footage.</strong> A LUT expects a clean input. Dropping it onto warm or dark raw footage magnifies every flaw immediately.</li>
+            <li><strong>Overusing HSL qualifiers on 8 bit video.</strong> Compressed mobile and consumer camera files break apart when keyed tightly, leaving jagged edges around lips, hair, and beards.</li>
+            <li><strong>Crushing blacks to fake a cinematic look.</strong> Pure black shadows with zero detail make darker skin tones lose separation from the background.</li>
+            <li><strong>Ignoring shot to shot continuity.</strong> A single dramatic frame means nothing if the face changes colour every time the camera angle cuts.</li>
+            </ol>
+            <p>If you want to go deeper into aligning skin across mixed phones and mirrorless cameras, read my guide on <a href="/blog/match-protect-skin-tones-mixed-cameras-resolve/">matching and protecting skin tones across mixed cameras</a> or explore my <a href="/services#colour-grading">colour grading services</a> if you would rather hand off finishing on a project.</p>
+            <h2 id="section-practical-pre-export-colour-checklist">Practical pre export colour checklist</h2>
+            <p>Before I render any graded timeline, I run through this short checklist.</p>
+            <ul>
+            <li>Exposure and white balance are corrected on dedicated nodes before any creative look node.</li>
+            <li>Highlights on faces hold smooth detail with no harsh clipping on the Waveform.</li>
+            <li>RGB Parade confirms neutral whites and clean shadows without unintended colour casts.</li>
+            <li>Skin tones sit naturally on the Vectorscope across both close ups and wide shots.</li>
+            <li>Every qualifier or Power Window has been checked in full motion playback for edge flicker.</li>
+            <li>Film grain sits on the final node after all colour and cleanup work.</li>
+            <li>Adjacent shots in the same scene match in brightness and skin warmth when toggling quickly across cuts.</li>
+            </ul>
+            <p class="article-source"><a href="https://salakoaderemi.substack.com/?r=7bt26&amp;utm_campaign=subscribe-page-share-screen&amp;utm_medium=web" target="_blank" rel="noopener">Subscribe to my Substack</a> to get new posts as I write them.<br />Explore finished colour work in the <a href="/work/red-eye-effect/">Red Eye Effect colour study</a>, browse my <a href="/portfolio">portfolio</a>, or review <a href="/services#colour-grading">DaVinci Resolve colour grading services</a>.</p>
           </div>
+          <aside class="author-byline" aria-label="About the author">
+            <img class="author-byline-avatar" src="/headshot.webp" alt="Aderemi Abdullah Salako" width="64" height="64" loading="lazy" decoding="async" />
+            <div class="author-byline-body">
+              <p class="author-byline-label">Written by</p>
+              <p class="author-byline-name">Aderemi Abdullah Salako</p>
+              <p class="author-byline-role">Video editor, colourist and VFX artist &middot; 6 years experience &middot; Nigeria</p>
+              <div class="author-byline-links">
+                <a href="/about">About</a>
+                <a href="/portfolio">Portfolio</a>
+              </div>
+            </div>
+          </aside>
           </article>
           <aside class="blog-ad-slot" aria-label="Advertisement">
             <p class="blog-ad-label">Advertisement</p>

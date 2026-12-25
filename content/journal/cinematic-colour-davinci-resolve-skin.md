@@ -3,114 +3,123 @@ title: How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin
 slug: cinematic-colour-davinci-resolve-skin
 status: published
 date: 2026-12-24
-tag: Colour Grade Note
-seoTitle: How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin
-description: 'Most weak colour grades fail in the same place.'
+updated: 2026-12-25
+category: Colour Grading
+tag: Colour Grading
+seoTitle: Cinematic Colour in DaVinci Resolve Without Crushing Skin
+description: A step by step DaVinci Resolve colour grading workflow for natural skin tones, clean contrast, scope checks, common mistakes, and a repeatable node tree.
 section: Colour grading
-dek: ''
-excerpt: 'Most weak colour grades fail in the same place.'
+dek: A disciplined order of operations for building depth, contrast, and mood in DaVinci Resolve while keeping faces natural across every cut.
+excerpt: Most weak colour grades fail on faces first. Here is the exact six node order, scope routine, and set of decision rules I use in DaVinci Resolve to build cinematic colour without pushing skin orange or muddy.
 cover: /assets/red-eye-effect-poster.jpg
+coverAlt: Close up frame from the Red Eye Effect colour grading study by Aderemi Abdullah Salako
 coverPosition: ''
-footnote: See this approach in the [Red Eye Effect colour study](/work/red-eye-effect/), or read about my [colour grading services](/services#colour-grading).
-readTime: 3 min read
+footnote: Explore finished colour work in the [Red Eye Effect colour study](/work/red-eye-effect/), browse my [portfolio](/portfolio), or review [DaVinci Resolve colour grading services](/services#colour-grading).
+readTime: ''
 sourceUrl: ''
-updated: ''
 ---
 
-Aderemi Salako is a video editor and colourist based in Nigeria and working remotely worldwide. He has six years of editing experience.
+Most weak colour grades fail in the exact same place.
 
-Most weak colour grades fail in the same place.
+The shadows turn muddy. The highlights clip before the frame feels rich. Worst of all, skin shifts toward orange, grey, or harsh magenta.
 
-The skin goes orange.
+After six years of editing and grading in DaVinci Resolve, I have learned that cinematic colour is not a LUT dropped onto a timeline. It is a sequence of calm technical decisions made in a reliable order.
 
-The shadows go muddy.
+When the order is right, you can build deep mood and still protect every face in the scene. When the order is wrong, you spend an hour trying to rescue skin that broke on node one.
 
-The highlights clip before the scene feels rich.
+## Why skin fails first in a colour grade
 
-Cinematic colour is not a filter you drop on top.
+Viewers may not know what colour space a camera recorded in, yet every viewer notices immediately when a human face looks wrong.
 
-It is a series of small decisions in the right order.
+Skin carries warm hues in the red and yellow range, right where many stylized film looks push shadows cool and midtones warm. If you add contrast and saturation before balancing exposure and white balance, skin absorbs twice the colour shift of the rest of the image.
 
-I start with exposure before I touch style.
+That problem gets even more obvious on darker complexions when lift is dropped too far, or on bright highlights across the forehead and cheekbones when gain clips early. Protecting skin starts long before you ever touch a qualifier.
 
-If the shot is too dark, no look will save it.
+<figure>
+  <img src="/assets/journal/cinematic-colour-davinci-resolve-skin/resolve-skin-node-tree.webp" alt="Six node DaVinci Resolve colour grading tree showing Exposure, White Balance, CST Working Space, parallel Skin Protect, Mood and Look, and Fine Grain" width="1200" height="675" loading="lazy" decoding="async" />
+  <figcaption>The six node grading order I start from in DaVinci Resolve so technical correction stays separated from mood and texture.</figcaption>
+</figure>
 
-If the shot is too bright, contrast will only make it harsh.
+## My step by step DaVinci Resolve node order
 
-I balance the image first.
+I prefer a clean, readable node tree over a complicated graph of twenty tiny adjustments. Every node has one job, which makes revisions fast when a client asks for a warmer or cleaner pass.
 
-White should look clean where the scene needs clean white.
+### Step 1: Normalize exposure before style
 
-Black should hold detail where the story needs detail.
+On node one, I use the Primaries Wheels or HDR exposure control to place the shot in a healthy brightness range.
 
-Then I set contrast with care.
+If the shot is underexposed, no creative look will make it feel cinematic. If the shot is overexposed, adding contrast will flatten the highlights on the face into a chalky patch.
 
-Contrast gives shape.
+I check the Waveform scope while adjusting Lift, Gamma, and Gain. Midtones should sit comfortably in the middle band, blacks should stay anchored without crushing into a flat floor, and specular highlights on skin should keep a smooth rolloff.
 
-Too much contrast steals life from faces.
+### Step 2: Fix white balance and tint
 
-I watch the skin while I work.
+Node two handles temperature and tint. I look at the RGB Parade scope and find a neutral reference in the scene, such as a white shirt, a grey wall, or the whites of the eyes.
 
-Skin tells the truth faster than scopes alone.
+Even if the final film is meant to feel warm, I still neutralize the starting footage first. Starting neutral lets me push warmth intentionally later instead of fighting an uneven green or yellow camera cast from mixed practical lights.
 
-Scopes still matter.
+### Step 3: Transform into a predictable working space
 
-They stop me from guessing.
+When grading Log footage from mirrorless or cinema cameras, I place a Color Space Transform on node three to move into DaVinci Wide Gamut and DaVinci Intermediate, with an output transform at the end of the tree to Rec.709 Gamma 2.4.
 
-They show me when one colour channel is running away from the others.
+Working in a wide intermediate space makes the contrast, pivot, and colour wheels behave smoothly. If I am grading standard Rec.709 phone footage, I skip the Log input transform and keep my moves gentler so 8 bit banding does not appear in gradients.
 
-After balance, I shape the mood.
+### Step 4: Build contrast and pivot with restraint
 
-Warm light can feel hopeful.
+Before adding colour style, I shape tonal contrast. I adjust Contrast together with Pivot so I control where the midpoint of the curve sits.
 
-Cool light can feel distant.
+Raising contrast with a low pivot deepens shadows while leaving skin midtones open. Dropping pivot too low drags faces down with the shadows and kills life in the eyes.
 
-Neither choice is right on its own.
+### Step 5: Protect skin in parallel before shaping the look
 
-The story decides.
+Once the base image is balanced, I branch a parallel node pair. One branch shapes the overall scene mood, such as cool shadows or gentle split toning. The second branch protects skin.
 
-A dance film can carry energy and glow.
+Rather than relying on an aggressive HSL qualifier that can chatter during motion, I often start with Hue vs Hue and Hue vs Sat curves, or a very soft feathered qualifier with clean denoise and blur radius.
 
-A quiet portrait may need restraint.
+Small moves matter here. Rotating skin hue by a couple of degrees or pulling excess saturation by five to ten percent is usually enough to restore a natural look.
 
-That restraint is where many grades become strong.
+<figure>
+  <img src="/assets/journal/cinematic-colour-davinci-resolve-skin/vectorscope-skin-tone-check.webp" alt="Scope verification workflow showing Waveform luma balance, RGB Parade channel alignment, Vectorscope skin tone indicator check, and real time playback review" width="1200" height="675" loading="lazy" decoding="async" />
+  <figcaption>The four scope and playback checks I run before locking a grade across a sequence.</figcaption>
+</figure>
 
-Selective colour comes late in my process.
+### Step 6: Finish with selective focus and light grain
 
-I protect skin first.
+Late in the tree, I use soft Power Windows to guide the viewer toward the subject. Lowering background exposure by a quarter stop does more for depth than pushing saturation across the whole frame.
 
-Then I guide the eye to the part of the frame that matters.
+I apply film grain on the final node at low opacity. Grain comes last so it lays an even texture over both the corrected skin and the background, helping clips shot in slightly different lighting feel like they belong to the same world.
 
-A red detail can pull attention.
+You can see this restrained selective approach on a finished piece in my [Red Eye Effect colour study](/work/red-eye-effect/), or browse more graded work in my [portfolio](/portfolio).
 
-A soft background can make a face feel closer.
+## Decision rules I actually use while grading
 
-The goal is not to show off the grade.
+Experience teaches you when to stop turning wheels. These are the practical rules I use on every project.
 
-The goal is to make the viewer feel the scene before they notice the work.
+- **Zoom out and look away for ten seconds.** Your eyes adapt quickly to warm or magenta casts. Stepping back resets your judgement faster than staring at scopes alone.
+- **Check skin cropped tight on the Vectorscope.** Drop a temporary Power Window around a cheek, turn on Highlight mode, and confirm the colour cluster sits near the skin tone indicator line rather than drifting heavily toward orange or green.
+- **Grade for the darkest and brightest shots first.** Matching the extremes of a sequence first keeps the middle shots consistent without constant rebalancing.
+- **Never use grain to hide broken exposure.** Grain adds subtle texture to a solid image. It cannot fix clipped highlights or noisy shadows.
+- **Play every shot in motion before locking.** A still frame hides qualifier flicker, banding in gradients, and skin shifts across head turns.
 
-Grain also comes late.
+## Common mistakes that ruin skin tones
 
-Grain can add texture.
+Most beginners run into the same four traps.
 
-Grain can also hide a weak image for a short while.
+1. **Stacking creative LUTs on unbalanced footage.** A LUT expects a clean input. Dropping it onto warm or dark raw footage magnifies every flaw immediately.
+2. **Overusing HSL qualifiers on 8 bit video.** Compressed mobile and consumer camera files break apart when keyed tightly, leaving jagged edges around lips, hair, and beards.
+3. **Crushing blacks to fake a cinematic look.** Pure black shadows with zero detail make darker skin tones lose separation from the background.
+4. **Ignoring shot to shot continuity.** A single dramatic frame means nothing if the face changes colour every time the camera angle cuts.
 
-I use it with a light hand.
+If you want to go deeper into aligning skin across mixed phones and mirrorless cameras, read my guide on [matching and protecting skin tones across mixed cameras](/blog/match-protect-skin-tones-mixed-cameras-resolve/) or explore my [colour grading services](/services#colour-grading) if you would rather hand off finishing on a project.
 
-Clean footage should still look clean.
+## Practical pre export colour checklist
 
-The final check is simple.
+Before I render any graded timeline, I run through this short checklist.
 
-I play the shot in motion.
-
-A still frame can lie.
-
-Motion shows banding.
-
-Motion shows flicker.
-
-Motion shows when skin changes colour across a cut.
-
-Good colour holds across the edit.
-
-That is the standard I use for client work and for my own studies.
+- Exposure and white balance are corrected on dedicated nodes before any creative look node.
+- Highlights on faces hold smooth detail with no harsh clipping on the Waveform.
+- RGB Parade confirms neutral whites and clean shadows without unintended colour casts.
+- Skin tones sit naturally on the Vectorscope across both close ups and wide shots.
+- Every qualifier or Power Window has been checked in full motion playback for edge flicker.
+- Film grain sits on the final node after all colour and cleanup work.
+- Adjacent shots in the same scene match in brightness and skin warmth when toggling quickly across cuts.

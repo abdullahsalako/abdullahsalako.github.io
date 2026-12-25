@@ -3,13 +3,15 @@ title: The DaVinci Resolve Node Workflow for Cinematic Skin Tones
 slug: node-workflow
 status: published
 date: 2026-09-15
-tag: Colour Grade Note
+category: Colour Grading
+tag: Colour Grading
 seoTitle: DaVinci Resolve Node Workflow for Cinematic Skin Tones
 description: 'How I build a DaVinci Resolve node tree for cinematic skin tones: exposure balance, LOG transform, parallel HSL isolation and a soft grain overlay.'
 section: Colour grading
 dek: ''
 excerpt: 'A structured breakdown of node-tree architecture: primary exposure balance, LOG transform, parallel HSL isolation, and a soft grain overlay.'
 cover: /assets/journal/image.jpg
+coverAlt: Close up colour grading reference frame showing warm balanced skin tones in DaVinci Resolve
 coverPosition: ''
 footnote: See this approach on a finished piece in the [Red Eye Effect colour study](/work/red-eye-effect/), or read about my [colour grading services](/services#colour-grading).
 readTime: 6 min read
