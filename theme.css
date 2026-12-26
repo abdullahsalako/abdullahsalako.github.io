@@ -323,9 +323,17 @@ h2,
 }
 
 .interior-hero h1,
-.article-head h1,
 .case-hero h1 {
   font-size: clamp(2.4rem, 5.4vw, 4.4rem);
+}
+
+.article-head {
+  max-width: 52rem;
+}
+
+.article-head h1 {
+  font-size: clamp(2rem, 3.6vw, 3.1rem);
+  line-height: 1.06;
 }
 
 .section-head h2 {
@@ -1089,8 +1097,111 @@ footer.site {
   }
 }
 
+.article-meta {
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.article-toc {
+  display: block;
+  position: static;
+  top: auto;
+  left: auto;
+  transform: none;
+  width: auto;
+  max-width: 40rem;
+  max-height: none;
+  overflow: visible;
+  margin: 32px 0 0;
+  padding: 16px 20px;
+  background: var(--paper-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  font: 400 13.5px/1.5 var(--ui);
+  color: var(--ink-soft);
+}
+
+.article-toc p {
+  margin: 0 0 10px;
+  color: var(--accent);
+  font: 700 11px/1.2 var(--ui);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.article-toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article-toc li + li {
+  margin-top: 8px;
+}
+
+.article-toc a {
+  display: block;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.article-toc a:hover,
+.article-toc a:focus-visible {
+  color: var(--accent);
+}
+
 .article-body {
   color: var(--ink);
+  margin-top: 32px;
+}
+
+.article-body h2 {
+  scroll-margin-top: 96px;
+}
+
+@media (min-width: 1024px) {
+  article[data-post-slug] {
+    display: grid;
+    grid-template-columns: minmax(0, 40rem) minmax(200px, 240px);
+    column-gap: clamp(40px, 5vw, 72px);
+    align-items: start;
+  }
+
+  article[data-post-slug] > .article-head {
+    grid-column: 1 / -1;
+  }
+
+  article[data-post-slug] > .article-body {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 48px;
+  }
+
+  article[data-post-slug] > .article-toc {
+    grid-column: 2;
+    grid-row: 2;
+    position: sticky;
+    top: 104px;
+    left: auto;
+    transform: none;
+    width: auto;
+    max-width: none;
+    max-height: calc(100vh - 128px);
+    overflow-y: auto;
+    margin: 48px 0 0;
+    padding: 4px 0 4px 18px;
+    background: transparent;
+    border: 0;
+    border-left: 1.5px solid var(--line);
+    border-radius: 0;
+    font-size: 13px;
+  }
+
+  article[data-post-slug] > .author-byline {
+    grid-column: 1;
+  }
 }
 
 .article-body a {
