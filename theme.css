@@ -1200,3 +1200,98 @@ footer.site {
     padding: 18px;
   }
 }
+
+/* ==========================================================================
+   Creator Toolkit Interactive Resource Cards & Inline Service Links
+   ========================================================================== */
+.toolkit-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.toolkit-resource {
+  padding: clamp(24px, 3vw, 34px);
+}
+
+.toolkit-resource:hover {
+  transform: none;
+}
+
+.toolkit-resource-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.toolkit-resource-head > div:first-child {
+  max-width: 58ch;
+}
+
+.toolkit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 18px;
+  flex: none;
+}
+
+.toolkit-body {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 32px;
+}
+
+.toolkit-body h4 {
+  grid-column: 1 / -1;
+  margin: 8px 0 -6px;
+  font: 700 13px/1.3 var(--ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.toolkit-body ul {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 28px;
+  font: 400 15px/1.6 var(--body);
+  color: var(--ink-soft);
+}
+
+.toolkit-body code {
+  font: 500 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: var(--paper-elevated);
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+.toolkit-guide-link {
+  margin: 22px 0 0 !important;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font: 500 14.5px/1.5 var(--ui) !important;
+  color: var(--ink) !important;
+}
+
+.toolkit-guide-link a,
+.service-block p a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 780px) {
+  .toolkit-body,
+  .toolkit-body ul {
+    grid-template-columns: 1fr;
+  }
+}

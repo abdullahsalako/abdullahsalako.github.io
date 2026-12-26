@@ -587,6 +587,23 @@ if (enquiryForm) enquiryForm.addEventListener('submit', async function (event) {
   });
 })();
 
+/* ---------- toolkit one-click copy buttons (toolkit.html) ---------- */
+(function () {
+  var btns = document.querySelectorAll('[data-copy-target]');
+  if (!btns.length || !navigator.clipboard) return;
+  btns.forEach(function (btn) {
+    var label = btn.textContent;
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy-target'));
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText.trim()).then(function () {
+        btn.textContent = 'Copied ✓';
+        setTimeout(function () { btn.textContent = label; }, 1800);
+      }).catch(function () {});
+    });
+  });
+})();
+
 /* ---------- blog category filters (blog/index.html) ---------- */
 (function () {
   var bar = document.querySelector('.blog-filters');

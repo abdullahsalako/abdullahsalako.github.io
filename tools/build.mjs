@@ -274,14 +274,13 @@ function writeLlms(published) {
   const posts = published.map((p) => `- [${p.title}](${p.url}): ${p.description}`).join('\n');
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# ${AUTHOR} — Remi Visuals
 
-> Official portfolio and blog of ${AUTHOR} (Remi Visuals), a video editor, AI VFX director and content strategist based in Nigeria, working remotely with clients worldwide. Cinematic video editing, AI video pipeline & VFX direction, DaVinci Resolve colour grading, motion design, creative direction and social content.
+> Official portfolio and blog of ${AUTHOR_FULL} (Remi Visuals), a video editor, colourist and AI VFX director based in Nigeria with 6 years of experience, working remotely with clients worldwide. Cinematic video editing, DaVinci Resolve colour grading, AI video pipeline & VFX direction, motion design, creative direction and content strategy.
 
 ## Pages
 
 - [Home](${SITE}/): Who I am, selected work and how to hire me
-- [Portfolio](${SITE}/portfolio): Selected video editing, colour grading and photography work
+- [Portfolio](${SITE}/portfolio): Selected video editing, colour grading and VFX case studies
 - [All Films](${SITE}/films): Full video portfolio gallery
-- [All Photography](${SITE}/photography): Full photography gallery
 - [Hollywood Dance Intensive](${SITE}/work/hollywood-dance-intensive/): Case study — 1:45 event promo and campaign film cut in DaVinci Resolve for @ayhollywood
 - [Red Eye Effect](${SITE}/work/red-eye-effect/): Case study — a cinematic colour study graded in DaVinci Resolve
 - [Real Estate Property Tour](${SITE}/work/real-estate-property-tour/): Case study — vertical short-form architectural video edit

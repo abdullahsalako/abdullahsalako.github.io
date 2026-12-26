@@ -19,7 +19,7 @@ import { slugify } from './build.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content/journal');
 const FEED = process.env.SUBSTACK_FEED || 'https://salakoaderemi.substack.com/feed';
-const STATUS = process.env.SUBSTACK_STATUS || 'published';
+const STATUS = process.env.SUBSTACK_STATUS || 'draft';
 const DRY = process.argv.includes('--dry-run');
 
 const canon = (u) => String(u || '').split(/[?#]/)[0].replace(/\/+$/, '');

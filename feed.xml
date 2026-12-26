@@ -87,44 +87,12 @@
       <description>A practical step by step zero cost AI video workflow using reference frames, Wan and LTX models in ComfyUI, compute discipline, and DaVinci Resolve finishing.</description>
     </item>
     <item>
-      <title>I Hated Spending It but I’m Grateful I Had It.</title>
-      <link>https://aderemisalako.me/blog/i-hated-spending-it-im-grateful-i-had-it/</link>
-      <guid isPermaLink="true">https://aderemisalako.me/blog/i-hated-spending-it-im-grateful-i-had-it/</guid>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
-      <category>Essay</category>
-      <description>I’m learning how to be antifragile</description>
-    </item>
-    <item>
-      <title>There Is No Light at the End of the Tunnel</title>
-      <link>https://aderemisalako.me/blog/there-is-no-light-at-the-end-of-the-tunnel/</link>
-      <guid isPermaLink="true">https://aderemisalako.me/blog/there-is-no-light-at-the-end-of-the-tunnel/</guid>
-      <pubDate>Thu, 08 Oct 2026 09:00:00 GMT</pubDate>
-      <category>Essay</category>
-      <description>Stop waiting to be happy</description>
-    </item>
-    <item>
       <title>The DaVinci Resolve Node Workflow for Cinematic Skin Tones</title>
       <link>https://aderemisalako.me/blog/node-workflow/</link>
       <guid isPermaLink="true">https://aderemisalako.me/blog/node-workflow/</guid>
       <pubDate>Tue, 15 Sep 2026 09:00:00 GMT</pubDate>
       <category>Colour Grading</category>
       <description>How I build a DaVinci Resolve node tree for cinematic skin tones: exposure balance, LOG transform, parallel HSL isolation and a soft grain overlay.</description>
-    </item>
-    <item>
-      <title>Are Men Polygamous in Nature?</title>
-      <link>https://aderemisalako.me/blog/are-men-polygamous-in-nature/</link>
-      <guid isPermaLink="true">https://aderemisalako.me/blog/are-men-polygamous-in-nature/</guid>
-      <pubDate>Sat, 15 Aug 2026 09:00:00 GMT</pubDate>
-      <category>Essay</category>
-      <description>What if monogamy is the exception, not the rule?</description>
-    </item>
-    <item>
-      <title>27, in Retrospect</title>
-      <link>https://aderemisalako.me/blog/27-in-retrospect/</link>
-      <guid isPermaLink="true">https://aderemisalako.me/blog/27-in-retrospect/</guid>
-      <pubDate>Tue, 14 Jul 2026 09:00:00 GMT</pubDate>
-      <category>Personal · Reflection</category>
-      <description>You don't notice the climb until you look down. A birthday reflection on turning 28, expectations and trying new things, by Aderemi A. Salako.</description>
     </item>
   </channel>
 </rss>

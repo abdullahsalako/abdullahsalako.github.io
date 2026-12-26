@@ -1,7 +1,7 @@
 ---
 title: There Is No Light at the End of the Tunnel
 slug: there-is-no-light-at-the-end-of-the-tunnel
-status: published
+status: draft
 date: '2026-10-08'
 tag: Essay
 dek: Stop waiting to be happy

@@ -1,7 +1,7 @@
 ---
 title: I Hated Spending It but I’m Grateful I Had It.
 slug: i-hated-spending-it-im-grateful-i-had-it
-status: published
+status: draft
 date: '2026-11-24'
 tag: Essay
 dek: I’m learning how to be antifragile

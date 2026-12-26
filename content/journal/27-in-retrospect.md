@@ -1,7 +1,7 @@
 ---
 title: '27, in Retrospect'
 slug: 27-in-retrospect
-status: published
+status: draft
 date: '2026-07-14'
 tag: Personal · Reflection
 section: Personal

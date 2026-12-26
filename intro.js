@@ -1,10 +1,11 @@
-/* Name-writing intro: plays on the first page of every new browser session, whichever page the visit starts on.
-   Loaded as a blocking script right after <body> opens. The animation itself lives in script.js.
+/* Name-writing intro: plays once per browser session on the homepage only (or any URL with ?intro=1).
+   Loaded right after <body> opens on index.html. The animation itself lives in script.js.
    Letter outlines are generated from Caveat (wght 600). */
 (function () {
   var d = document.documentElement, seen = false, force = /[?&]intro=1(?:&|$)/.test(location.search);
+  var isHome = location.pathname === '/' || location.pathname === '/index.html';
   try { seen = !force && sessionStorage.getItem('rv-intro') === '1'; } catch (e) {}
-  if (seen || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !document.body) return;
+  if ((!isHome && !force) || seen || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !document.body) return;
   try { sessionStorage.setItem('rv-intro', '1'); } catch (e) {}
   d.classList.add('intro-on');
   // failsafe: never leave the page covered if script.js never runs

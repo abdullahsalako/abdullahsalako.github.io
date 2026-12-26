@@ -24,7 +24,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Caveat:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/styles.css" />
-    <link rel="stylesheet" href="/theme.css?v=15" />
+    <link rel="stylesheet" href="/theme.css?v=16" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -50,12 +50,11 @@
     </script>
     <link rel="stylesheet" href="/addons/addons.css?v=2" />
     <script src="/addons/addons.js?v=2" data-ao="cursor,progress,recede" defer></script>
-    <script src="/script.js?v=10" defer></script>
+    <script src="/script.js?v=11" defer></script>
     <link rel="icon" type="image/png" href="/portrait-favicon.png" />
     <link rel="apple-touch-icon" href="/portrait-favicon.png" />
   </head>
   <body>
-    <script src="/intro.js"></script>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site">
       <div class="head-row">
@@ -99,26 +98,114 @@
         <div class="wrap">
           <div class="section-head">
             <h2>Start here</h2>
-            <p class="note">A small library of useful things I use in my own creative workflow.</p>
+            <p class="note">Use any checklist directly on this page, copy it in one click, or download the Markdown file.</p>
           </div>
-          <div class="service-grid toolkit-grid">
-            <article class="service toolkit-card">
-              <p class="kicker">01 &middot; Workflow</p>
-              <h3>Video editing checklist</h3>
-              <p>A simple pass-by-pass checklist for moving from rough cut to a clean, finished export.</p>
-              <a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Video%20Editing%20Checklist">Get the checklist &rarr;</a>
+          <div class="toolkit-stack">
+            <article class="service toolkit-resource" id="editing-checklist">
+              <div class="toolkit-resource-head">
+                <div>
+                  <p class="kicker">01 &middot; Workflow</p>
+                  <h3>Video editing pre-delivery checklist</h3>
+                  <p>A four-pass checklist for moving from rough assembly to a clean, verified client master without flash frames, buried speech, or caption typos.</p>
+                </div>
+                <div class="toolkit-actions">
+                  <button class="contact-copy-btn" type="button" data-copy-target="tpl-editing-checklist">Copy checklist</button>
+                  <a class="link-cta" href="/assets/toolkit/video-editing-checklist.md" download="video-editing-checklist.md">Download (.md) &darr;</a>
+                </div>
+              </div>
+              <div class="toolkit-body" id="tpl-editing-checklist">
+                <h4>Pass 1: Setup &amp; Spoken Spine</h4>
+                <ul>
+                  <li>Confirm timeline resolution, aspect ratio (16:9 or 9:16), and frame rate match the brief.</li>
+                  <li>Organize bins into A-Cam, B-Cam or Phone, B-Roll, Audio, and Brand Assets.</li>
+                  <li>Lock the first 3 seconds on a clear visual and spoken promise with no slow intro.</li>
+                  <li>Trim filler, false starts, and dead air on Track A1 while keeping natural breath beats.</li>
+                </ul>
+                <h4>Pass 2: Muted Visual &amp; Caption Pass</h4>
+                <ul>
+                  <li>Watch the full cut completely muted from frame one to final black.</li>
+                  <li>Spot 1-frame flash frames, black gaps, or stagnant shots that need a mid-video pattern shift.</li>
+                  <li>Keep captions inside 9:16 safe zones (above bottom 22% platform UI, clear of right-side icons, 2 to 4 words per line).</li>
+                  <li>Proofread every proper name, handle, city, and punctuation mark manually.</li>
+                </ul>
+                <h4>Pass 3: Eyes-Closed Fairlight Audio Pass</h4>
+                <ul>
+                  <li>Separate Dialogue, Room Tone, Foley/SFX, and Music onto dedicated tracks.</li>
+                  <li>Apply an 80 Hz high-pass filter and gentle compression on speech; bridge cuts with continuous room tone.</li>
+                  <li>Duck music 18 to 24 dB beneath dialogue and check loudness near -14 LUFS (-1 dBTP ceiling).</li>
+                </ul>
+                <h4>Pass 4: Colour Continuity &amp; Exported File Check</h4>
+                <ul>
+                  <li>Scrub across camera switches to verify steady skin tones and black levels.</li>
+                  <li>Play the actual rendered MP4/MOV outside DaVinci Resolve and test vertical cuts on a phone speaker.</li>
+                </ul>
+              </div>
+              <p class="toolkit-guide-link">Read the full walkthrough: <a href="/blog/pre-delivery-video-review-checklist/">How I Review a Video Cut Before Client Delivery &rarr;</a></p>
             </article>
-            <article class="service toolkit-card">
-              <p class="kicker">02 &middot; Planning</p>
-              <h3>Content planning template</h3>
-              <p>Turn loose ideas into a repeatable rhythm of hooks, formats and publish-ready videos.</p>
-              <a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Content%20Planning%20Template">Get the template &rarr;</a>
+
+            <article class="service toolkit-resource" id="planning-template">
+              <div class="toolkit-resource-head">
+                <div>
+                  <p class="kicker">02 &middot; Planning &amp; Handoff</p>
+                  <h3>Content planning &amp; client brief template</h3>
+                  <p>Turn loose ideas into a clear one-page brief, repeatable hook structure, and organized footage folder handoff before editing starts.</p>
+                </div>
+                <div class="toolkit-actions">
+                  <button class="contact-copy-btn" type="button" data-copy-target="tpl-planning-template">Copy template</button>
+                  <a class="link-cta" href="/assets/toolkit/content-planning-template.md" download="content-planning-template.md">Download (.md) &darr;</a>
+                </div>
+              </div>
+              <div class="toolkit-body" id="tpl-planning-template">
+                <h4>1. Project &amp; Deliverable Spec</h4>
+                <ul>
+                  <li><strong>Goal:</strong> What should the viewer understand, feel, or do after watching?</li>
+                  <li><strong>Platform &amp; Aspect Ratio:</strong> YouTube (16:9), Reels / TikTok / Shorts (9:16), or dual delivery.</li>
+                  <li><strong>Target Length &amp; Deadline:</strong> Desired runtime and target review/publish date.</li>
+                </ul>
+                <h4>2. Hook &amp; Story Architecture</h4>
+                <ul>
+                  <li><strong>00:00 to 00:03 Hook:</strong> Opening visual frame + spoken first sentence + max 5-word screen hook.</li>
+                  <li><strong>Core Beats:</strong> Context &rarr; Proof or Demonstration &rarr; Mid-video Tempo Shift &rarr; Clean Payoff &amp; single CTA.</li>
+                </ul>
+                <h4>3. File Handoff Standard</h4>
+                <ul>
+                  <li>Upload original camera/phone files directly to Drive, Dropbox, or Frame.io (never via chat apps).</li>
+                  <li>Sort into four folders: <code>01_FOOTAGE</code>, <code>02_AUDIO</code>, <code>03_BRAND</code>, and <code>04_BRIEF</code>.</li>
+                  <li>Include exact spellings for names/handles and 2 reference video links with one note on why each works.</li>
+                </ul>
+              </div>
+              <p class="toolkit-guide-link">Read the full walkthrough: <a href="/blog/prepare-footage-briefs-video-editor/">How Clients Can Prepare Footage and Briefs Before Sending Files &rarr;</a></p>
             </article>
-            <article class="service toolkit-card">
-              <p class="kicker">03 &middot; Colour</p>
-              <h3>Colour grading starter guide</h3>
-              <p>A practical order of operations for getting from a flat image to a confident, consistent look in DaVinci Resolve.</p>
-              <a class="link-cta" href="mailto:hello@aderemisalako.me?subject=Creator%20Toolkit%20%E2%80%94%20Colour%20Grading%20Guide">Get the guide &rarr;</a>
+
+            <article class="service toolkit-resource" id="colour-guide">
+              <div class="toolkit-resource-head">
+                <div>
+                  <p class="kicker">03 &middot; Colour Grading</p>
+                  <h3>DaVinci Resolve colour grading starter guide</h3>
+                  <p>My repeatable six-node order of operations for balancing exposure, transforming Log footage, matching mixed cameras, and protecting natural skin tones.</p>
+                </div>
+                <div class="toolkit-actions">
+                  <button class="contact-copy-btn" type="button" data-copy-target="tpl-colour-guide">Copy guide</button>
+                  <a class="link-cta" href="/assets/toolkit/colour-grading-starter-guide.md" download="colour-grading-starter-guide.md">Download (.md) &darr;</a>
+                </div>
+              </div>
+              <div class="toolkit-body" id="tpl-colour-guide">
+                <h4>Six-Node Base Tree Order</h4>
+                <ul>
+                  <li><strong>Node 01 (Exposure):</strong> Balance Lift, Gamma, and Gain on the Waveform while protecting highlight rolloff on faces.</li>
+                  <li><strong>Node 02 (White Balance):</strong> Align RGB Parade channels on neutral references before introducing warmth or mood.</li>
+                  <li><strong>Node 03 (CST / Working Space):</strong> Transform camera Log into DaVinci Wide Gamut (skip Log input CST on 8-bit Rec.709 phone clips).</li>
+                  <li><strong>Node 04 (Parallel Skin Protect):</strong> Use gentle Hue vs Hue and Hue vs Sat curves to keep skin steady on the Vectorscope skin line.</li>
+                  <li><strong>Node 05 (Mood &amp; Focus):</strong> Shape Contrast/Pivot and use soft Power Windows to quiet distracting backgrounds.</li>
+                  <li><strong>Node 06 (Fine Grain):</strong> Apply subtle grain last so corrected skin and mixed cameras share one unified texture.</li>
+                </ul>
+                <h4>Multi-Camera Matching Quick Rules</h4>
+                <ul>
+                  <li>Balance one well-exposed hero shot first, click <strong>Grab Still</strong>, and match secondary cameras in Split Screen.</li>
+                  <li>Soften harsh smartphone Midtone Detail slightly (-5 to -10) and apply creative looks at the Group Post-Clip level.</li>
+                </ul>
+              </div>
+              <p class="toolkit-guide-link">Read the full walkthrough: <a href="/blog/cinematic-colour-davinci-resolve-skin/">How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin &rarr;</a></p>
             </article>
           </div>
           <div class="toolkit-note">

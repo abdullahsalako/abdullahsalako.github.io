@@ -1,7 +1,7 @@
 ---
 title: Are Men Polygamous in Nature?
 slug: are-men-polygamous-in-nature
-status: published
+status: draft
 date: '2026-08-15'
 tag: Essay
 dek: 'What if monogamy is the exception, not the rule?'

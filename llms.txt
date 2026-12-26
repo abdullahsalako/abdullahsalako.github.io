@@ -1,13 +1,12 @@
 # Aderemi Salako — Remi Visuals
 
-> Official portfolio and blog of Aderemi Salako (Remi Visuals), a video editor, AI VFX director and content strategist based in Nigeria, working remotely with clients worldwide. Cinematic video editing, AI video pipeline & VFX direction, DaVinci Resolve colour grading, motion design, creative direction and social content.
+> Official portfolio and blog of Aderemi Abdullah Salako (Remi Visuals), a video editor, colourist and AI VFX director based in Nigeria with 6 years of experience, working remotely with clients worldwide. Cinematic video editing, DaVinci Resolve colour grading, AI video pipeline & VFX direction, motion design, creative direction and content strategy.
 
 ## Pages
 
 - [Home](https://aderemisalako.me/): Who I am, selected work and how to hire me
-- [Portfolio](https://aderemisalako.me/portfolio): Selected video editing, colour grading and photography work
+- [Portfolio](https://aderemisalako.me/portfolio): Selected video editing, colour grading and VFX case studies
 - [All Films](https://aderemisalako.me/films): Full video portfolio gallery
-- [All Photography](https://aderemisalako.me/photography): Full photography gallery
 - [Hollywood Dance Intensive](https://aderemisalako.me/work/hollywood-dance-intensive/): Case study — 1:45 event promo and campaign film cut in DaVinci Resolve for @ayhollywood
 - [Red Eye Effect](https://aderemisalako.me/work/red-eye-effect/): Case study — a cinematic colour study graded in DaVinci Resolve
 - [Real Estate Property Tour](https://aderemisalako.me/work/real-estate-property-tour/): Case study — vertical short-form architectural video edit
@@ -38,11 +37,7 @@
 - [How I Build Cinematic Colour in DaVinci Resolve Without Crushing Skin](https://aderemisalako.me/blog/cinematic-colour-davinci-resolve-skin/): A step by step DaVinci Resolve colour grading workflow for natural skin tones, clean contrast, scope checks, common mistakes, and a repeatable node tree.
 - [How I Pace a Short Video So People Keep Watching](https://aderemisalako.me/blog/pace-short-video-retention/): A practical step by step editing workflow for pacing Reels, TikToks, and Shorts using hook clarity, cut rhythm, J and L cuts, silence, and sound tests.
 - [My Zero Cost AI Video Workflow With Wan LTX and ComfyUI](https://aderemisalako.me/blog/zero-cost-ai-video-workflow-wan-ltx-comfyui/): A practical step by step zero cost AI video workflow using reference frames, Wan and LTX models in ComfyUI, compute discipline, and DaVinci Resolve finishing.
-- [I Hated Spending It but I’m Grateful I Had It.](https://aderemisalako.me/blog/i-hated-spending-it-im-grateful-i-had-it/): I’m learning how to be antifragile
-- [There Is No Light at the End of the Tunnel](https://aderemisalako.me/blog/there-is-no-light-at-the-end-of-the-tunnel/): Stop waiting to be happy
 - [The DaVinci Resolve Node Workflow for Cinematic Skin Tones](https://aderemisalako.me/blog/node-workflow/): How I build a DaVinci Resolve node tree for cinematic skin tones: exposure balance, LOG transform, parallel HSL isolation and a soft grain overlay.
-- [Are Men Polygamous in Nature?](https://aderemisalako.me/blog/are-men-polygamous-in-nature/): What if monogamy is the exception, not the rule?
-- [27, in Retrospect](https://aderemisalako.me/blog/27-in-retrospect/): You don't notice the climb until you look down. A birthday reflection on turning 28, expectations and trying new things, by Aderemi A. Salako.
 
 ## Optional
 

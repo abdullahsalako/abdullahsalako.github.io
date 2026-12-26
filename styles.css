@@ -1,6 +1,6 @@
 :root{
-  --paper:#faf7f1; --ink:#1c1a16; --muted:#726b5e; --line:#ddd6c7; --accent:#a8501f;
-  --display:'Fraunces',Georgia,serif; --body:'Inter',Arial,sans-serif;
+  --paper:#f4f0e8; --ink:#11161c; --muted:#6e6a61; --line:rgba(17,22,28,.14); --accent:#d92323;
+  --display:'Bagel Fat One',cursive; --body:'Newsreader',Georgia,serif;
   --gutter:clamp(40px,6vw,72px);
 }
 *{box-sizing:border-box}
@@ -371,12 +371,7 @@ footer.site{border-top:1px solid var(--line);padding:32px 0}
   .site-nav a{padding:11px 0 9px}
   .tile-grid{gap:8px}
   .gallery+.gallery{margin-top:60px;padding-top:34px}
-  .case-list{margin-top:72px;padding-top:36px;border-top:1px solid var(--line)}
-.case-list h2{font:500 1.3rem/1.3 var(--display);margin:0 0 14px}
-.case-list .note,.contact-note a{font:400 14px/1.6 var(--body);color:var(--muted)}
-.case-list .note a,.contact-note a,.case-outcome p a:not(.link-cta){color:var(--accent);border-bottom:1px solid var(--accent)}
-.case-outcome .link-cta+.link-cta{margin-left:24px}
-.coming-soon{margin-top:52px}
+  .coming-soon{margin-top:52px}
   .journal-row{gap:18px}
 }
 @media(max-width:360px){
